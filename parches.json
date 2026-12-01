@@ -2,6 +2,167 @@
  "fuente": "Resumen de las notas oficiales de NC (y aion2hub.com para Corea), revisado el 2026-11-24.",
  "parches": [
   {
+   "region": "KR",
+   "fecha": "2026-12-02",
+   "url": "https://aion2.plaync.com/ko-kr/board/update/view?articleId=6b0f20382f6f863e479f6cef",
+   "titulo": "Ludra en modo desafío y menos robo de vida en PvP",
+   "titulo_en": "Ludra challenge mode and less life drain in PvP",
+   "resumen": "Nota oficial. Se abre Ludra en modo desafío (1,2 M de CP) con mascota y título como premio hasta el 23 de diciembre. En PvP se recorta el robo de vida y se suaviza la reducción de curación, y todas las clases reciben ajustes, sobre todo de supervivencia y daño PvE.",
+   "resumen_en": "Official note. Ludra challenge mode opens (1.2M CP) with a pet and title as rewards until December 23. In PvP life drain is cut and healing reduction is softened, and every class gets tweaks, mostly to survivability and PvE damage.",
+   "cambios": [
+    {
+     "tipo": "nuevo",
+     "area": "contenido",
+     "clase": null,
+     "titulo": "Ludra en modo desafío",
+     "detalle": "Se abre la dificultad desafío de Abyssal Forge: Ludra. Nivel 55, 1,2 M de CP para entrar y 1 resurrección. En la fase 2 el aumento de daño por la espalda cuenta también de frente.",
+     "importante": true,
+     "titulo_en": "Ludra challenge mode",
+     "detalle_en": "The challenge difficulty of Abyssal Forge: Ludra opens. Level 55, 1.2M CP to enter and 1 revive. In phase 2 back damage amplification also counts from the front."
+    },
+    {
+     "tipo": "nuevo",
+     "area": "evento",
+     "clase": null,
+     "titulo": "Evento Ludra desafío: mascota y título",
+     "detalle": "Del 2 al 23 de diciembre. Superarlo da la mascota Ludra y hacerlo en menos de 20 minutos da un título exclusivo. Una vez por semana, con misiones de temporada.",
+     "importante": true,
+     "titulo_en": "Ludra challenge event: pet and title",
+     "detalle_en": "From December 2 to 23. Clearing it gives the Ludra pet and clearing it in under 20 minutes gives an exclusive title. Once per week, via season missions."
+    },
+    {
+     "tipo": "nerf",
+     "area": "sistema",
+     "clase": null,
+     "titulo": "Menos robo de vida en PvP",
+     "detalle": "Diez habilidades de reducción de curación (una o dos por clase) añaden reducción de robo de vida. En Arena y Abismo la reducción de curación recibida baja del 50 % al 30 % y se suma un 15 % menos de robo de vida.",
+     "importante": true,
+     "titulo_en": "Less life drain in PvP",
+     "detalle_en": "Ten healing reduction skills (one or two per class) add life drain reduction. In Arena and Abyss received healing reduction drops from 50% to 30% and life drain is reduced by 15%."
+    },
+    {
+     "tipo": "buff",
+     "area": "clase",
+     "clase": "Gladiator",
+     "titulo": "Gladiador: mejor recarga y más amenaza",
+     "detalle": "Una especialidad de su golpe fuerte recarga en 40 y 20 s en vez de 40 y 40 s. Con 2 cargas de furia dos golpes generan un 50 % más de amenaza. Tres bufos se aplican más rápido.",
+     "importante": false,
+     "titulo_en": "Gladiator: better recharge and more threat",
+     "detalle_en": "One specialization of its heavy strike recharges in 40 and 20 s instead of 40 and 40 s. With 2 fury stacks two strikes generate 50% more threat. Three buffs apply faster."
+    },
+    {
+     "tipo": "buff",
+     "area": "clase",
+     "clase": "Templar",
+     "titulo": "Templario: Juicio +10 % PvP",
+     "detalle": "Juicio hace un 10 % más en PvP y su ventana de lanzamiento seguido pasa de 1,5 a 3 s. Una especialidad de Castigo cambia velocidad de habilidad +30 % por golpe múltiple +50 %.",
+     "importante": false,
+     "titulo_en": "Templar: Judgment +10% PvP",
+     "detalle_en": "Judgment deals 10% more in PvP and its follow-up cast window goes from 1.5 to 3 s. A Punishment specialization swaps +30% skill speed for +50% multi-hit."
+    },
+    {
+     "tipo": "cambio",
+     "area": "clase",
+     "clase": "Assassin",
+     "titulo": "Asesino: menos inmunidad a proyectiles",
+     "detalle": "Una especialidad del contrato de evasión baja la inmunidad a proyectiles del 50 % al 25 %. Mejoras visuales de sus cargas y del sigilo.",
+     "importante": false,
+     "titulo_en": "Assassin: less projectile immunity",
+     "detalle_en": "An evasion contract specialization lowers projectile immunity from 50% to 25%. Visual improvements to its stacks and stealth."
+    },
+    {
+     "tipo": "buff",
+     "area": "clase",
+     "clase": "Brawler",
+     "titulo": "Luchador: más aguante y menos dependencia del bloqueo",
+     "detalle": "Su habilidad de imparable y su golpe al suelo mejoran (la vida no baja del 40 % y +5 % de robo de vida). Gastar ira reduce hasta un 100 % la recarga de dos ataques. Recupera ira fuera de combate.",
+     "importante": false,
+     "titulo_en": "Brawler: more sustain and less reliance on blocking",
+     "detalle_en": "Its unstoppable skill and ground slam improve (HP does not drop below 40% and +5% life drain). Spending rage cuts up to 100% of two attacks' cooldown. Regains rage out of combat."
+    },
+    {
+     "tipo": "buff",
+     "area": "clase",
+     "clase": "Chanter",
+     "titulo": "Cantor: más daño PvE",
+     "detalle": "Varios ataques suben entre un 5 % y un 20 % en PvE. Su barrera evita bajar del 40 % de vida y una especialidad de velocidad sube del 10 % al 15 %.",
+     "importante": false,
+     "titulo_en": "Chanter: more PvE damage",
+     "detalle_en": "Several attacks gain between 5% and 20% in PvE. Its barrier prevents dropping below 40% HP and a movement speed specialization goes from 10% to 15%."
+    },
+    {
+     "tipo": "buff",
+     "area": "clase",
+     "clase": "Ranger",
+     "titulo": "Arquero: más supervivencia",
+     "detalle": "Aliento de la naturaleza dura 10 s en vez de 6 y cura un 35 % en vez de un 25 %. Mejoras visuales en varias habilidades.",
+     "importante": false,
+     "titulo_en": "Ranger: more survivability",
+     "detalle_en": "Breath of Nature lasts 10 s instead of 6 and heals 35% instead of 25%. Visual improvements to several skills."
+    },
+    {
+     "tipo": "buff",
+     "area": "clase",
+     "clase": "Sorcerer",
+     "titulo": "Hechicero: más daño a congelados",
+     "detalle": "Dos habilidades de hielo hacen un 150 % extra a objetivos congelados. Nuevo efecto de frío que baja la resistencia a congelación (3 %, hasta 5 cargas). El calor de Llamas infernales dura 7 s en vez de 5.",
+     "importante": false,
+     "titulo_en": "Sorcerer: more damage to frozen targets",
+     "detalle_en": "Two ice skills deal 150% extra to frozen targets. New chill effect lowers freeze resistance (3%, up to 5 stacks). Hellfire heat lasts 7 s instead of 5."
+    },
+    {
+     "tipo": "buff",
+     "area": "clase",
+     "clase": "Spiritmaster",
+     "titulo": "Invocador: más control y maná",
+     "detalle": "Su habilidad de dominio del espacio ralentiza 10 s en vez de 3 y sus especialidades cambian (una pasa de atar a sellar). El espíritu de agua recupera 40 de maná en vez de 20.",
+     "importante": false,
+     "titulo_en": "Spiritmaster: more control and mana",
+     "detalle_en": "Its space domination skill slows for 10 s instead of 3 and its specializations change (one goes from bind to silence). The water spirit restores 40 mana instead of 20."
+    },
+    {
+     "tipo": "buff",
+     "area": "clase",
+     "clase": "Cleric",
+     "titulo": "Clérigo: algo de daño y curas más rápidas",
+     "detalle": "Una bendición da amplificación de daño de todos los elementos durante 10 s (0,3 % por nivel). Dos curas cancelan lo que estés haciendo al pulsarlas y una recarga baja 4 s en vez de 3.",
+     "importante": false,
+     "titulo_en": "Cleric: some damage and faster heals",
+     "detalle_en": "A blessing grants all-element damage amplification for 10 s (0.3% per level). Two heals cancel your current action when pressed and one cooldown drops 4 s instead of 3."
+    },
+    {
+     "tipo": "cambio",
+     "area": "evento",
+     "clase": null,
+     "titulo": "Fin del evento de aniversario en invasiones",
+     "detalle": "Las invasiones dimensionales vuelven a las 12:30, 18:30 y 23:30 en lugar del evento de los Shugo.",
+     "importante": false,
+     "titulo_en": "Anniversary event ends in invasions",
+     "detalle_en": "Dimensional invasions return at 12:30, 18:30 and 23:30 instead of the Shugo event."
+    },
+    {
+     "tipo": "arreglo",
+     "area": "sistema",
+     "clase": null,
+     "titulo": "Se pierden puntos de rango aunque te mate alguien de más nivel",
+     "detalle": "En PvP ahora se pierden puntos de rango también al morir contra un rival de nivel más alto.",
+     "importante": false,
+     "titulo_en": "Rank points lost even to higher level players",
+     "detalle_en": "In PvP you now lose rank points when killed by a higher level opponent too."
+    },
+    {
+     "tipo": "cambio",
+     "area": "sistema",
+     "clase": null,
+     "titulo": "Mejoras de interfaz",
+     "detalle": "Fabricación por lotes de pociones, pergaminos y piedras del abismo, cancelar la vinculación de alma, ver tickets y kinah de cada personaje al cambiar, dificultad visible en las mazmorras y botones con la tecla F.",
+     "importante": false,
+     "titulo_en": "Interface improvements",
+     "detalle_en": "Batch crafting of potions, scrolls and abyss stones, cancelling soul binding, seeing each character's tickets and kinah when switching, dungeon difficulty shown and buttons usable with F."
+    }
+   ]
+  },
+  {
    "region": "EU",
    "fecha": "2026-11-26",
    "url": "https://aion2.plaync.com/en-us/board/notice/view?articleId=6b079e1563dd78f52230e0fe",
