@@ -2,6 +2,97 @@
  "fuente": "Resumen de las notas oficiales de NC (y aion2hub.com para Corea), revisado el 2026-11-24.",
  "parches": [
   {
+   "region": "EU",
+   "fecha": "2026-12-02",
+   "titulo": "Evento de invierno y doble kina en la Forja de Ludra",
+   "url": "https://aion2.plaync.com/en-us/board/update/view?articleId=6b0fd000aeebab965ff06ba5",
+   "resumen": "Nota oficial. Evento de invierno hasta el 16 de diciembre (CET): mercader Snowman con materiales por 1.216 kina, más Hidden Cubes y el doble de aperturas de cubos de Expedition y Transcendence. La Forja abisal de Ludra da el doble de kina, Bargott tarda más en enfurecerse y se arregla la entrada al corredor del bando derrotado, con 20.000 puntos de Abismo de compensación.",
+   "titulo_en": "Winter event and double Kina in the Ludra Forge",
+   "resumen_en": "Official note. Winter event until December 16 (CET): Snowman merchant with materials for 1,216 Kina, more Hidden Cubes and double Expedition and Transcendence cube openings. Abyssal Forge: Ludra gives double Kina, Bargott's frenzy comes later and the defeated faction corridor entry is fixed, with 20,000 Abyss Points as compensation.",
+   "cambios": [
+    {
+     "tipo": "nuevo",
+     "area": "evento",
+     "clase": null,
+     "titulo": "Mercader Snowman de invierno",
+     "detalle": "Del 2 al 16 de diciembre (CET) aparece un mercader Snowman en Verteron (Dawn Legion Base y Zumion Village) y Altgard (Safe Haven y Nornir Assembly). Vende por 1.216 kina cada cosa, desde nivel 45 y con límite semanal por servidor: cofre de material Wrathful (1/semana), Sync Stone única (3), 6.000 Phantasmal Fragments (1), 15.000 Oath Coins (1), cofre de Theostone raro (2), Radiant Odyle (2), Manastone intermedia (15) y Soulstone intermedia (15).",
+     "importante": true,
+     "titulo_en": "Winter Snowman merchant",
+     "detalle_en": "From December 2 to 16 (CET) a Snowman merchant appears in Verteron (Dawn Legion Base and Zumion Village) and Altgard (Safe Haven and Nornir Assembly). Everything costs 1,216 Kina, from level 45 with a weekly limit per server: Wrathful Material Selection Chest (1/week), Unique Sync Stone (3), 6,000 Phantasmal Fragments (1), 15,000 Oath Coins (1), Rare Theostone Selection Chest (2), Radiant Odyle (2), Intermediate Manastone (15) and Intermediate Soulstone (15)."
+    },
+    {
+     "tipo": "cambio",
+     "area": "evento",
+     "clase": null,
+     "titulo": "Más Hidden Cubes y cubos grandes",
+     "detalle": "Durante el evento los Hidden Cubes del mapa reaparecen más a menudo y salen Large Hidden Cubes con más premios, que piden 5 llaves para abrirse.",
+     "importante": false,
+     "titulo_en": "More Hidden Cubes and large cubes",
+     "detalle_en": "During the event, field Hidden Cubes respawn more often and Large Hidden Cubes with more rewards appear; they need 5 keys to open."
+    },
+    {
+     "tipo": "cambio",
+     "area": "evento",
+     "clase": null,
+     "titulo": "Más aperturas de cubos de Expedition y Transcendence",
+     "detalle": "Durante el evento el límite de aperturas de cubos de recompensa de Expedition y Transcendence pasa de x1 a x2 sin membresía y de x2 a x3 con membresía. No cuenta para Exploración (Krao, Urugugu, Fire Temple) ni Santuarios (Ludra, Bargott).",
+     "importante": true,
+     "titulo_en": "More Expedition and Transcendence cube openings",
+     "detalle_en": "During the event, the Expedition and Transcendence reward cube opening limit goes from x1 to x2 without membership and from x2 to x3 with membership. It does not apply to Exploration (Krao, Urugugu, Fire Temple) or Sanctuaries (Ludra, Bargott)."
+    },
+    {
+     "tipo": "cambio",
+     "area": "contenido",
+     "clase": null,
+     "titulo": "Doble kina en la Forja abisal de Ludra",
+     "detalle": "La kina que da Abyssal Forge: Ludra se duplica.",
+     "importante": true,
+     "titulo_en": "Double Kina in the Ludra Abyssal Forge",
+     "detalle_en": "The Kina reward in Abyssal Forge: Ludra is doubled."
+    },
+    {
+     "tipo": "cambio",
+     "area": "contenido",
+     "clase": null,
+     "titulo": "Bargott se enfurece más tarde",
+     "detalle": "En el Santuario de evento Corroded Decontamination Facility el temporizador de furia de Bargott sube de 8 a 10 minutos. Sus monedas de los Odyle Energy Cubes ya no se pueden guardar en el almacén del servidor.",
+     "importante": false,
+     "titulo_en": "Bargott enrages later",
+     "detalle_en": "In the event Sanctuary Corroded Decontamination Facility, Bargott's frenzy timer goes from 8 to 10 minutes. Its coins from Odyle Energy Cubes can no longer be stored in Server Storage."
+    },
+    {
+     "tipo": "arreglo",
+     "area": "sistema",
+     "clase": null,
+     "titulo": "Corredor del bando derrotado en el Abismo",
+     "detalle": "Se arregla que no se pudiera entrar al corredor del bando derrotado tras la Dominación de Artefactos. Los personajes de servidores que perdieron 3-0 el jueves 26 de noviembre, con nivel 45 y nivel de objeto 1.000 o más y que no pudieron entrar, reciben 20.000 puntos de Abismo por correo.",
+     "importante": false,
+     "titulo_en": "Defeated faction corridor in the Abyss",
+     "detalle_en": "Fixed being unable to enter the defeated faction corridor after Artifact Domination. Characters on servers defeated 3-0 on Thursday November 26, level 45 with item level 1,000 or higher, who could not enter, get 20,000 Abyss Points by mail."
+    },
+    {
+     "tipo": "arreglo",
+     "area": "sistema",
+     "clase": null,
+     "titulo": "Fijación de objetivo y caídas en vuelo",
+     "detalle": "Se corrige que el fijado de objetivo fallara a veces en combates grandes y que los jugadores cayeran al chocar con otros volando o planeando. Los cofres de kina tendrán un precio mínimo de venta según su grado.",
+     "importante": false,
+     "titulo_en": "Targeting and falling while flying",
+     "detalle_en": "Fixed targeting sometimes failing in large battles and players falling when colliding with others while flying or gliding. Kina Chests get a minimum sale price based on their grade."
+    },
+    {
+     "tipo": "nuevo",
+     "area": "objeto",
+     "clase": null,
+     "titulo": "Pase Pledge of Dawn y nuevos aspectos",
+     "detalle": "Nuevo Daeva Pass Pledge of Dawn (básico gratis, premium por 500 Quna con 20 Battle Enhance Scrolls) hasta el 16 de diciembre, y nuevos aspectos, mascota y alas en la tienda.",
+     "importante": false,
+     "titulo_en": "Pledge of Dawn pass and new skins",
+     "detalle_en": "New Daeva Pass Pledge of Dawn (basic free, premium for 500 Quna with 20 Battle Enhance Scrolls) until December 16, plus new skins, pet and wings in the shop."
+    }
+   ]
+  },
+  {
    "region": "KR",
    "fecha": "2026-12-02",
    "url": "https://aion2.plaync.com/ko-kr/board/update/view?articleId=6b0f20382f6f863e479f6cef",
