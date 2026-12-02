@@ -1,5 +1,5 @@
 {
- "fecha": "2026-11-25",
+ "fecha": "2026-12-02",
  "n": 60,
  "clases": {
   "Assassin": {
@@ -12,58 +12,58 @@
     },
     {
      "nombre": "Swift Contract",
-     "pct": 90,
-     "nivel": 19.5
+     "pct": 92,
+     "nivel": 19.6
     },
     {
      "nombre": "Triniel's Dagger",
-     "pct": 58,
-     "nivel": 17.5
+     "pct": 71,
+     "nivel": 17.0
     },
     {
      "nombre": "Savage Fang",
-     "pct": 59,
-     "nivel": 17.2
-    },
-    {
-     "nombre": "Evasion Stance",
-     "pct": 42,
-     "nivel": 17.6
-    },
-    {
-     "nombre": "Throw Shadowblade",
-     "pct": 24,
-     "nivel": 18.6
-    },
-    {
-     "nombre": "Shadow Walk",
-     "pct": 15,
-     "nivel": 17.9
-    },
-    {
-     "nombre": "Spiral Slice",
-     "pct": 8,
-     "nivel": 20.0
-    },
-    {
-     "nombre": "Aerial Bind",
-     "pct": 3,
+     "pct": 68,
      "nivel": 17.5
     },
     {
-     "nombre": "Shadowstep",
-     "pct": 2,
-     "nivel": 20.0
+     "nombre": "Evasion Stance",
+     "pct": 46,
+     "nivel": 16.3
     },
     {
-     "nombre": "Evasion Contract",
-     "pct": 2,
-     "nivel": 20.0
+     "nombre": "Throw Shadowblade",
+     "pct": 25,
+     "nivel": 17.8
+    },
+    {
+     "nombre": "Shadow Walk",
+     "pct": 19,
+     "nivel": 18.3
     },
     {
      "nombre": "Smoke Bomb",
+     "pct": 12,
+     "nivel": 15.7
+    },
+    {
+     "nombre": "Assault Ambush",
+     "pct": 10,
+     "nivel": 14.2
+    },
+    {
+     "nombre": "Spiral Slice",
+     "pct": 7,
+     "nivel": 20.0
+    },
+    {
+     "nombre": "Shadowstep",
+     "pct": 3,
+     "nivel": 10.5
+    },
+    {
+     "nombre": "Aerial Bind",
      "pct": 2,
-     "nivel": 1.0
+     "nivel": 15.0
     }
    ]
   },
@@ -77,58 +77,58 @@
     },
     {
      "nombre": "Power of the Storm",
-     "pct": 90,
-     "nivel": 18.9
-    },
-    {
-     "nombre": "Guardian Blessing",
-     "pct": 65,
-     "nivel": 18.7
+     "pct": 92,
+     "nivel": 19.0
     },
     {
      "nombre": "Sprint Mantra",
-     "pct": 55,
-     "nivel": 17.9
+     "pct": 75,
+     "nivel": 17.4
+    },
+    {
+     "nombre": "Guardian Blessing",
+     "pct": 70,
+     "nivel": 18.5
     },
     {
      "nombre": "Marchutan's Wrath",
-     "pct": 48,
-     "nivel": 17.5
+     "pct": 53,
+     "nivel": 17.0
     },
     {
      "nombre": "Focused Defense",
-     "pct": 25,
-     "nivel": 16.1
+     "pct": 32,
+     "nivel": 15.6
     },
     {
-     "nombre": "Obliterate",
+     "nombre": "Fracturing Blow",
      "pct": 7,
      "nivel": 14.0
     },
     {
-     "nombre": "Fracturing Blow",
+     "nombre": "Obliterate",
      "pct": 5,
-     "nivel": 15.0
-    },
-    {
-     "nombre": "Ensnaring Mark",
-     "pct": 2,
-     "nivel": 20.0
+     "nivel": 12.0
     },
     {
      "nombre": "Assault Shock",
-     "pct": 2,
-     "nivel": 20.0
+     "pct": 3,
+     "nivel": 18.0
     },
     {
      "nombre": "Impeding Authority",
-     "pct": 2,
-     "nivel": 17.0
+     "pct": 3,
+     "nivel": 16.5
     },
     {
      "nombre": "Healing Touch",
+     "pct": 3,
+     "nivel": 12.5
+    },
+    {
+     "nombre": "Barrier Spell",
      "pct": 2,
-     "nivel": 5.0
+     "nivel": 1.0
     }
    ]
   },
@@ -142,8 +142,8 @@
     },
     {
      "nombre": "Prayer of Amplification",
-     "pct": 85,
-     "nivel": 17.1
+     "pct": 83,
+     "nivel": 17.0
     },
     {
      "nombre": "Light of Protection",
@@ -153,47 +153,47 @@
     {
      "nombre": "Noble Aura",
      "pct": 75,
-     "nivel": 16.8
+     "nivel": 16.6
     },
     {
      "nombre": "Yustiel's Power",
-     "pct": 17,
-     "nivel": 18.2
-    },
-    {
-     "nombre": "Summon Resurrection",
-     "pct": 23,
-     "nivel": 7.6
-    },
-    {
-     "nombre": "Benevolence",
-     "pct": 10,
-     "nivel": 16.2
+     "pct": 22,
+     "nivel": 17.9
     },
     {
      "nombre": "Salvation",
-     "pct": 8,
-     "nivel": 19.0
-    },
-    {
-     "nombre": "Absolution",
-     "pct": 7,
-     "nivel": 17.5
-    },
-    {
-     "nombre": "Voice of Doom",
-     "pct": 7,
-     "nivel": 7.0
+     "pct": 18,
+     "nivel": 17.3
     },
     {
      "nombre": "Assault Mark",
-     "pct": 2,
-     "nivel": 18.0
+     "pct": 15,
+     "nivel": 15.8
+    },
+    {
+     "nombre": "Absolution",
+     "pct": 13,
+     "nivel": 17.1
+    },
+    {
+     "nombre": "Benevolence",
+     "pct": 13,
+     "nivel": 16.0
+    },
+    {
+     "nombre": "Summon Resurrection",
+     "pct": 27,
+     "nivel": 7.1
     },
     {
      "nombre": "Power Burst",
-     "pct": 3,
-     "nivel": 5.5
+     "pct": 10,
+     "nivel": 13.0
+    },
+    {
+     "nombre": "Voice of Doom",
+     "pct": 12,
+     "nivel": 10.4
     }
    ]
   },
@@ -207,43 +207,48 @@
     },
     {
      "nombre": "Rage Burst",
-     "pct": 86,
-     "nivel": 18.9
+     "pct": 90,
+     "nivel": 19.0
     },
     {
      "nombre": "Zikel's Blessing",
      "pct": 86,
-     "nivel": 18.4
+     "nivel": 18.3
     },
     {
      "nombre": "Focused Block",
-     "pct": 56,
-     "nivel": 14.1
+     "pct": 64,
+     "nivel": 13.8
     },
     {
      "nombre": "Wave Armor",
-     "pct": 31,
-     "nivel": 19.4
-    },
-    {
-     "nombre": "Blade Toss",
-     "pct": 19,
-     "nivel": 15.4
-    },
-    {
-     "nombre": "Tenaciousness",
-     "pct": 14,
-     "nivel": 17.5
+     "pct": 44,
+     "nivel": 18.5
     },
     {
      "nombre": "Lifestealing Blade",
-     "pct": 8,
-     "nivel": 17.6
+     "pct": 22,
+     "nivel": 16.7
+    },
+    {
+     "nombre": "Blade Toss",
+     "pct": 15,
+     "nivel": 14.3
+    },
+    {
+     "nombre": "Tenaciousness",
+     "pct": 15,
+     "nivel": 14.1
     },
     {
      "nombre": "Wrath Wave",
      "pct": 7,
      "nivel": 5.8
+    },
+    {
+     "nombre": "Assault Strike",
+     "pct": 2,
+     "nivel": 15.0
     },
     {
      "nombre": "Armor of Balance",
@@ -272,38 +277,38 @@
     },
     {
      "nombre": "Griffon Arrow",
-     "pct": 81,
-     "nivel": 17.9
-    },
-    {
-     "nombre": "Mother Nature's Breath",
-     "pct": 12,
-     "nivel": 17.3
-    },
-    {
-     "nombre": "Ambush Kick",
-     "pct": 7,
-     "nivel": 18.8
-    },
-    {
-     "nombre": "Explosive Arrow",
-     "pct": 14,
-     "nivel": 8.9
-    },
-    {
-     "nombre": "Sealing Arrow",
-     "pct": 3,
+     "pct": 83,
      "nivel": 17.5
     },
     {
-     "nombre": "Arrow Storm",
+     "nombre": "Explosive Arrow",
+     "pct": 41,
+     "nivel": 14.7
+    },
+    {
+     "nombre": "Mother Nature's Breath",
+     "pct": 14,
+     "nivel": 15.8
+    },
+    {
+     "nombre": "Ambush Kick",
+     "pct": 9,
+     "nivel": 19.0
+    },
+    {
+     "nombre": "Sealing Arrow",
      "pct": 5,
-     "nivel": 10.0
+     "nivel": 14.3
+    },
+    {
+     "nombre": "Arrow Storm",
+     "pct": 7,
+     "nivel": 7.8
     },
     {
      "nombre": "Assault Smite",
      "pct": 2,
-     "nivel": 20.0
+     "nivel": 16.0
     },
     {
      "nombre": "Stealth",
@@ -326,24 +331,34 @@
      "nivel": 19.7
     },
     {
-     "nombre": "Fire Wall",
-     "pct": 83,
-     "nivel": 18.9
-    },
-    {
      "nombre": "Delayed Explosion",
-     "pct": 85,
+     "pct": 90,
      "nivel": 18.2
     },
     {
+     "nombre": "Fire Wall",
+     "pct": 85,
+     "nivel": 18.8
+    },
+    {
      "nombre": "Cold Storm",
-     "pct": 73,
+     "pct": 78,
      "nivel": 17.3
     },
     {
      "nombre": "Steel Barrier",
-     "pct": 27,
-     "nivel": 18.6
+     "pct": 42,
+     "nivel": 17.1
+    },
+    {
+     "nombre": "Glacial Smite",
+     "pct": 8,
+     "nivel": 17.6
+    },
+    {
+     "nombre": "Hibernation",
+     "pct": 10,
+     "nivel": 14.0
     },
     {
      "nombre": "Soul Freeze",
@@ -356,14 +371,9 @@
      "nivel": 15.2
     },
     {
-     "nombre": "Hibernation",
-     "pct": 8,
-     "nivel": 14.6
-    },
-    {
-     "nombre": "Glacial Smite",
-     "pct": 3,
-     "nivel": 20.0
+     "nombre": "Assault Bombardment",
+     "pct": 5,
+     "nivel": 16.0
     },
     {
      "nombre": "Curse: Tree",
@@ -388,12 +398,12 @@
     {
      "nombre": "Summon: Ancient Spirit",
      "pct": 97,
-     "nivel": 18.8
+     "nivel": 18.7
     },
     {
      "nombre": "Flame Blessing",
-     "pct": 88,
-     "nivel": 17.6
+     "pct": 92,
+     "nivel": 17.1
     },
     {
      "nombre": "Jointstrike: Corrode",
@@ -402,8 +412,18 @@
     },
     {
      "nombre": "Jointstrike: Destructive Attack",
+     "pct": 31,
+     "nivel": 16.8
+    },
+    {
+     "nombre": "Siphon",
+     "pct": 17,
+     "nivel": 13.1
+    },
+    {
+     "nombre": "Command: Proxy",
      "pct": 7,
-     "nivel": 19.8
+     "nivel": 15.2
     },
     {
      "nombre": "Seize Magic",
@@ -411,9 +431,9 @@
      "nivel": 18.3
     },
     {
-     "nombre": "Command: Proxy",
-     "pct": 3,
-     "nivel": 20.0
+     "nombre": "Magic Block",
+     "pct": 2,
+     "nivel": 16.0
     },
     {
      "nombre": "Cry of Terror",
@@ -421,14 +441,14 @@
      "nivel": 15.0
     },
     {
-     "nombre": "Siphon",
-     "pct": 3,
-     "nivel": 9.5
+     "nombre": "Cursed Cloud",
+     "pct": 2,
+     "nivel": 12.0
     },
     {
      "nombre": "Assault Terror",
-     "pct": 2,
-     "nivel": 10.0
+     "pct": 3,
+     "nivel": 5.5
     }
    ]
   },
@@ -436,49 +456,54 @@
    "n": 60,
    "estigmas": [
     {
-     "nombre": "Noble Armor",
-     "pct": 93,
-     "nivel": 18.6
-    },
-    {
      "nombre": "Battlefield Banner",
      "pct": 85,
      "nivel": 19.9
     },
     {
-     "nombre": "Taunt",
-     "pct": 68,
-     "nivel": 19.6
-    },
-    {
-     "nombre": "Doom Shield",
-     "pct": 60,
-     "nivel": 19.0
-    },
-    {
-     "nombre": "Shield of Protection",
-     "pct": 48,
-     "nivel": 16.9
-    },
-    {
-     "nombre": "Empyrean Lord's Punishment",
-     "pct": 22,
+     "nombre": "Noble Armor",
+     "pct": 93,
      "nivel": 18.1
     },
     {
+     "nombre": "Taunt",
+     "pct": 72,
+     "nivel": 19.5
+    },
+    {
+     "nombre": "Doom Shield",
+     "pct": 67,
+     "nivel": 18.6
+    },
+    {
+     "nombre": "Shield of Protection",
+     "pct": 57,
+     "nivel": 16.5
+    },
+    {
+     "nombre": "Empyrean Lord's Punishment",
+     "pct": 30,
+     "nivel": 17.1
+    },
+    {
      "nombre": "Nezekan's Shield",
-     "pct": 8,
-     "nivel": 19.8
+     "pct": 12,
+     "nivel": 19.3
     },
     {
      "nombre": "Second Skin",
-     "pct": 3,
+     "pct": 5,
      "nivel": 20.0
     },
     {
      "nombre": "Executing Blade",
-     "pct": 3,
-     "nivel": 17.5
+     "pct": 5,
+     "nivel": 18.3
+    },
+    {
+     "nombre": "Armor of Balance",
+     "pct": 5,
+     "nivel": 17.0
     },
     {
      "nombre": "Grapple",
@@ -486,12 +511,12 @@
      "nivel": 15.0
     },
     {
-     "nombre": "Comrade in Arms",
+     "nombre": "Assault Fury",
      "pct": 2,
      "nivel": 20.0
     },
     {
-     "nombre": "Armor of Balance",
+     "nombre": "Comrade in Arms",
      "pct": 2,
      "nivel": 20.0
     }
