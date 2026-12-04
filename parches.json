@@ -3,6 +3,27 @@
  "parches": [
   {
    "region": "EU",
+   "fecha": "2026-12-04",
+   "titulo": "Parche de cliente: mejoras de estabilidad",
+   "url": "https://aion2.plaync.com/en-us/board/notice/view?articleId=6b12870f080aa64695eff4f6",
+   "resumen": "Nota oficial. Parche de cliente sin mantenimiento con arreglos para mejorar la estabilidad. Para aplicarlo hay que cerrar el juego, actualizar desde Steam o PURPLE y volver a entrar.",
+   "titulo_en": "Client patch: stability improvements",
+   "resumen_en": "Official note. Client patch without maintenance, with fixes to improve stability. To apply it, exit the game, update through Steam or PURPLE and start it again.",
+   "cambios": [
+    {
+     "tipo": "arreglo",
+     "area": "sistema",
+     "clase": null,
+     "titulo": "Estabilidad del cliente",
+     "detalle": "Arreglos para mejorar la estabilidad del cliente del juego. Cierra el juego, actualiza desde Steam o PURPLE y vuelve a abrirlo.",
+     "importante": false,
+     "titulo_en": "Client stability",
+     "detalle_en": "Fixes to improve game client stability. Exit the game, update through Steam or PURPLE and start it again."
+    }
+   ]
+  },
+  {
+   "region": "EU",
    "fecha": "2026-12-02",
    "titulo": "Evento de invierno y doble kina en la Forja de Ludra",
    "url": "https://aion2.plaync.com/en-us/board/update/view?articleId=6b0fd000aeebab965ff06ba5",
