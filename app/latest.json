@@ -1,11 +1,11 @@
 {
- "version": "1.6.1",
- "notes": "Vínculo en kinah y líneas de skill como top %",
- "pub_date": "2026-11-25T14:53:10Z",
+ "version": "1.6.2",
+ "notes": "Los lectores de pantalla indican qué sección está abierta en el menú principal.",
+ "pub_date": "2026-12-06T11:16:55Z",
  "platforms": {
   "windows-x86_64": {
-   "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSTmVsRk8xVkhiQXkrTWxpV1JsM3l0N21sZkFHcDlZN0xLbkNVYVpGOGFNekQ4d3lKQ3U0QWhiUlJ4UEVNSGt5emU2RDJTOGwrZnVzbEJ6R2dmcThKaGl3aUs1UEZLaWdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1NjE4Mzg1CWZpbGU6QXNjZW5kXzEuNi4xX3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjYuMQpKakg3L3I5c1dpUXZRam5QZGQzd0pxQXZYUHZ6VVJLZkVMbGtzczJsV3pOV3ZlcFJjZkNoa2RmWWRHSFFqNnlMZWhWa0RrUUI2V3J3bGhjZTBNZVpCUT09Cg==",
-   "url": "https://github.com/albertodoradofernandez-sys/ascend-datos/releases/download/v1.6.1/Ascend_1.6.1_x64-setup.exe"
+   "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSTmVsRk8xVkhiQXpGN082ZzFjWnpkZjc2ZTNqU0paTFk4TXQ4SGpCdVhuMDJTQnV6Q0tOS2lBZVB5WTBBSmR2cEptaURiY0VFTU9vRUtSTmNVSk1NeHQrRCswTHNHY0FjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTMxNjc5CWZpbGU6QXNjZW5kXzEuNi4yX3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjYuMgpJTllFMFVTK25oeSttdmxxUis0YkJFM0NPbHVsVU9qZVI2bDQydmgyYjRzVmZ4WWFzM0ZiM1VaYzVZY09Bam1CQUFuaFhpVGl5ZGNmb3JvanRhQ3ZBQT09Cg==",
+   "url": "https://github.com/albertodoradofernandez/ascend-datos/releases/download/v1.6.2/Ascend_1.6.2_x64-setup.exe"
   }
  }
 }
