@@ -17,11 +17,18 @@ async function proxy(req, ctx, d, ruta) {
   const cache = caches.default;
   let r = await cache.match(clave);
   if (!r) {
-    const resp = await fetch(arriba.toString(), {
-      headers: { 'User-Agent': 'Ascend-Web/1.0', Accept: 'application/json', Referer: 'https://aion2.plaync.com/' },
-    });
+    let resp;
+    try {
+      resp = await fetch(arriba.toString(), {
+        redirect: 'error',
+        headers: { 'User-Agent': 'Ascend-Web/1.0', Accept: 'application/json', Referer: 'https://aion2.plaync.com/' },
+      });
+    } catch {
+      return new Response('Error de la API oficial', { status: 502, headers: { 'Cache-Control': 'no-store' } });
+    }
     r = new Response(resp.body, resp);
-    r.headers.set('Cache-Control', `public, max-age=${d.cache}`);
+    r.headers.set('Cache-Control', resp.ok ? `public, max-age=${d.cache}` : 'no-store');
+    r.headers.set('X-Content-Type-Options', 'nosniff');
     if (resp.ok) ctx.waitUntil(cache.put(clave, r.clone()));
   }
   return r;
@@ -31,7 +38,7 @@ export default {
   async fetch(req, env, ctx) {
     const url = new URL(req.url);
     const [, destino, ...resto] = url.pathname.split('/');
-    const d = DESTINOS[destino];
+    const d = Object.hasOwn(DESTINOS, destino) ? DESTINOS[destino] : null;
     if (d) {
       if (req.method !== 'GET') return new Response('Solo GET', { status: 405 });
       const ruta = '/' + resto.join('/');
