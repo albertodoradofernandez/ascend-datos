@@ -2,6 +2,147 @@
  "fuente": "Resumen de las notas oficiales de NC (y aion2hub.com para Corea), revisado el 2026-11-24.",
  "parches": [
   {
+   "region": "KR",
+   "fecha": "2026-12-09",
+   "url": "https://aion2.plaync.com/ko-kr/board/update/view?articleId=6b181c7e2882fec9dc91af86",
+   "titulo": "Muspel más fácil, santuarios sin energía Od y ajustes de clases",
+   "resumen": "Nota oficial. Bajan la dificultad de Muspel en normal y difícil, los santuarios dejan de gastar energía Od y llega el modo en solitario al Legado oculto de Noiran. Gladiador, Luchador, Cazador y Hechicero reciben mejoras, y anuncian para la semana que viene el arreglo del bloqueo en PvP y un editor del HUD.",
+   "cambios": [
+    {
+     "tipo": "cambio",
+     "area": "contenido",
+     "clase": null,
+     "titulo": "Muspel más fácil en normal y difícil",
+     "detalle": "En el santuario Cáliz de Muspel (normal y difícil) bajan la dificultad y el daño de varias mecánicas para que el fallo de uno no castigue a toda la fuerza: menos golpes al escudo con Iskariel (2 en normal, 3 en difícil) y menos daño en área de varias habilidades de Kaldrix.",
+     "importante": true,
+     "titulo_en": "Easier Muspel on normal and hard",
+     "detalle_en": "In the Muspel's Chalice sanctuary (normal and hard), several mechanics deal less damage and are easier to break so one player's mistake does not punish the whole force: fewer shield hits on Iskariel (2 on normal, 3 on hard) and less area damage from several Kaldrix skills."
+    },
+    {
+     "tipo": "cambio",
+     "area": "sistema",
+     "clase": null,
+     "titulo": "Los santuarios ya no gastan energía Od",
+     "detalle": "Se elimina el gasto de energía Od en todos los santuarios.",
+     "importante": true,
+     "titulo_en": "Sanctuaries no longer cost Od energy",
+     "detalle_en": "Od energy cost is removed from all sanctuaries."
+    },
+    {
+     "tipo": "nuevo",
+     "area": "contenido",
+     "clase": null,
+     "titulo": "Modo en solitario en el Legado oculto de Noiran",
+     "detalle": "La trascendencia Legado oculto de Noiran tiene modo para 1 jugador, con jefes ajustados. Se quita el rasgo de erosión de Od alternativa, cambian los puntos por enemigo (120, 130 y 140 por fase) y su gasto de energía Od sube a 80.",
+     "importante": true,
+     "titulo_en": "Solo mode in Noiran's Hidden Legacy",
+     "detalle_en": "The Noiran's Hidden Legacy transcendence gets a 1 player mode with adjusted bosses. The alternate Od erosion trait is removed, points per enemy change (120, 130 and 140 per stage) and its Od energy cost rises to 80."
+    },
+    {
+     "tipo": "nuevo",
+     "area": "evento",
+     "clase": null,
+     "titulo": "Expulsión por inactividad en Shugo Festa e Invasión dimensional",
+     "detalle": "Si no mueves el personaje 20 segundos te expulsan y pierdes la recompensa de esa ronda (aviso a los 12 s; en «¿No es esta casilla?» 13 s y aviso a los 6 s).",
+     "importante": false,
+     "titulo_en": "AFK kick in Shugo Festa and Dimensional Invasion",
+     "detalle_en": "If you do not move your character for 20 seconds you are kicked and lose that round's reward (warning at 12 s; in the tile game 13 s with a warning at 6 s)."
+    },
+    {
+     "tipo": "cambio",
+     "area": "contenido",
+     "clase": null,
+     "titulo": "Nuevo emparejamiento de servidores en el Abismo",
+     "detalle": "Con el reemparejamiento de servidores se reinician las conquistas de artefactos y el Corredor del Abismo, con nuevos grupos y horarios.",
+     "importante": false,
+     "titulo_en": "New Abyss server matchups",
+     "detalle_en": "With the server rematch, artifact captures and the Abyss Corridor reset, with new groups and schedules."
+    },
+    {
+     "tipo": "buff",
+     "area": "clase",
+     "clase": "Gladiator",
+     "titulo": "Gladiador: Explosión de furia mejor para el grupo",
+     "detalle": "La contusión dura 20 s en vez de 10. La especialización 4 deja de subir tu daño (10 % PvE, 5 % PvP) y pasa a bajar la resistencia al daño del objetivo en lo mismo. No se acumula con el efecto del Templario.",
+     "importante": true,
+     "titulo_en": "Gladiator: Fury Burst better for the group",
+     "detalle_en": "The bruise lasts 20 s instead of 10. Specialization 4 no longer raises your own damage (10% PvE, 5% PvP) and instead lowers the target's damage resistance by the same amount. It does not stack with the Templar's effect."
+    },
+    {
+     "tipo": "buff",
+     "area": "clase",
+     "clase": "Brawler",
+     "titulo": "Luchador: más daño PvE y más robo de vida",
+     "detalle": "Tres habilidades de combo hacen un 10 % más de daño PvE y Golpe al suelo roba un 7 % de vida en vez de un 5 %. La furia fuera de combate se recupera cada 3 s para que el estado desbocado se quite bien.",
+     "importante": true,
+     "titulo_en": "Brawler: more PvE damage and more life drain",
+     "detalle_en": "Three combo skills deal 10% more PvE damage and Ground Smash drains 7% life instead of 5%. Rage outside combat recovers every 3 s so the berserk state ends properly."
+    },
+    {
+     "tipo": "buff",
+     "area": "clase",
+     "clase": "Ranger",
+     "titulo": "Cazador: más supervivencia en PvP",
+     "detalle": "Patada sorpresa da 1 o 2 s de sigilo en vez de escudo y Disparo de apoyo añade un escudo del 30 % de la vida durante 30 s. Flecha de objetivo activa al momento la Flecha de ruptura.",
+     "importante": true,
+     "titulo_en": "Ranger: more PvP survivability",
+     "detalle_en": "Surprise Kick grants 1 or 2 s of stealth instead of a shield and Support Shot adds a shield of 30% of life for 30 s. Target Arrow instantly enables Rupture Arrow."
+    },
+    {
+     "tipo": "cambio",
+     "area": "clase",
+     "clase": "Sorcerer",
+     "titulo": "Hechicero: Llama infernal más cómoda y más daño PvP de hielo",
+     "detalle": "Con el estado de fuego, un solo uso de Llama infernal lo consume, para no tener que repetirla. Explosión gélida hace un 15 % más de daño PvP.",
+     "importante": true,
+     "titulo_en": "Sorcerer: easier Hellfire and more PvP frost damage",
+     "detalle_en": "While in the fire state, a single Hellfire use consumes it, so you no longer need to repeat it. Frost Burst deals 15% more PvP damage."
+    },
+    {
+     "tipo": "cambio",
+     "area": "clase",
+     "clase": "Templar",
+     "titulo": "Templario y Asesino: solo efectos visuales",
+     "detalle": "Ajustes de efectos y sonido en Juicio (Templario) y Explosión de marca (Asesino), sin cambios de daño.",
+     "importante": false,
+     "titulo_en": "Templar and Assassin: visual effects only",
+     "detalle_en": "Effect and sound tweaks on Judgment (Templar) and Mark Burst (Assassin), with no damage changes."
+    },
+    {
+     "tipo": "nuevo",
+     "area": "sistema",
+     "clase": null,
+     "titulo": "Anunciado para la semana que viene",
+     "detalle": "Arreglo para que el bloqueo y la penetración de bloqueo cuenten bien en PvP, editor del HUD de combate, habilidades que dejaban de aplicar su efecto al cancelarse y mejor visibilidad de invulnerabilidad e inmortalidad.",
+     "importante": true,
+     "titulo_en": "Announced for next week",
+     "detalle_en": "A fix so block and block penetration count properly in PvP, a combat HUD editor, skills that failed to apply their effect when cancelled, and clearer invulnerability and immortality visuals."
+    },
+    {
+     "tipo": "nuevo",
+     "area": "evento",
+     "clase": null,
+     "titulo": "Pase Daeva: El viaje continúa",
+     "detalle": "Del 9 al 22 de diciembre, nivel 45 o más. Básico por 2.000.000 de kinah; premium por 500 de moneda de pago con 10 de energía Od.",
+     "importante": false,
+     "titulo_en": "Daeva Pass: The Journey Continues",
+     "detalle_en": "From December 9 to 22, level 45 or higher. Basic for 2,000,000 kinah; premium for 500 premium currency with 10 Od energy."
+    },
+    {
+     "tipo": "arreglo",
+     "area": "sistema",
+     "clase": null,
+     "titulo": "Arreglos y compensaciones",
+     "detalle": "Arreglos en jefes de Erakus, Ludra y Castillo del Daeva caído, atajos con Ctrl o Shift, cielo demasiado claro con algunas GPU AMD y logros. Se devuelve el kinah gastado en la piedra de invocación de Kisk de la disputa retirada.",
+     "importante": false,
+     "titulo_en": "Fixes and compensation",
+     "detalle_en": "Fixes for bosses in Erakus, Ludra and the Fallen Daeva's Castle, Ctrl or Shift shortcuts, an overly bright sky on some AMD GPUs and achievements. Kinah spent on the withdrawn contest Kisk summoning stone is refunded."
+    }
+   ],
+   "titulo_en": "Easier Muspel, sanctuaries without Od energy and class tweaks",
+   "resumen_en": "Official note. Muspel gets easier on normal and hard, sanctuaries stop costing Od energy and Noiran's Hidden Legacy gets a solo mode. Gladiator, Brawler, Ranger and Sorcerer get buffs, and next week's fix for PvP block plus a HUD editor are announced."
+  },
+  {
    "region": "EU",
    "fecha": "2026-12-04",
    "titulo": "Parche de cliente: mejoras de estabilidad",
