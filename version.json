@@ -1,7 +1,7 @@
 {
- "version": "202612091338",
- "fecha": "2026-12-09T13:38:57",
- "notas": "Parche del 2026-12-09: energía Odyle a kina y opción de números de daño",
+ "version": "202612091611",
+ "fecha": "2026-12-09T16:11:47",
+ "notas": "Semana del 2026-12-09: meta EU y KR al día tras el parche del 9 de diciembre (energía Odyle a kina, Muspel más fácil en KR)",
  "archivos": [
   "comun.db.gz",
   "parches.json",
