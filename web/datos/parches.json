@@ -2,6 +2,67 @@
  "fuente": "Resumen de las notas oficiales de NC (y aion2hub.com para Corea), revisado el 2026-11-24.",
  "parches": [
   {
+   "region": "EU",
+   "fecha": "2026-12-09",
+   "titulo": "Energía Odyle a kina y opción de números de daño",
+   "url": "https://aion2.plaync.com/en-us/board/update/view?articleId=6b18b3763a907c0a3cccdf15",
+   "resumen": "Nota oficial. Receta temporal de Substance Morph para convertir la energía Odyle en kina ligada (hasta el 16 de diciembre CET), opción para mostrar los números de daño de cada golpe y varios arreglos, entre ellos el botín cruzado de los jefes de campo Nutah y Resana. El 16 de diciembre (CET) se reajusta el emparejamiento de servidores del Abismo y Spacetime Rift.",
+   "titulo_en": "Odyle Energy to Kina and damage floater option",
+   "resumen_en": "Official note. Temporary Substance Morph recipe to turn Odyle Energy into bound Kina (until December 16 CET), an option to show damage floaters for each hit and several fixes, including the swapped loot of field bosses Nutah and Resana. On December 16 (CET) the Abyss and Spacetime Rift server matchmaking is adjusted.",
+   "cambios": [
+    {
+     "tipo": "nuevo",
+     "area": "sistema",
+     "clase": null,
+     "titulo": "Energía Odyle a kina ligada",
+     "detalle": "Nueva receta de Substance Morph: Odyle Energy (ligada) da 100.000 kina ligada y Small Odyle Energy (ligada) da 25.000. La receta se retira el 16 de diciembre a las 8:00 CET.",
+     "importante": true,
+     "titulo_en": "Odyle Energy to bound Kina",
+     "detalle_en": "New Substance Morph recipe: Odyle Energy (bound) gives 100,000 bound Kina and Small Odyle Energy (bound) gives 25,000. The recipe is removed on December 16 at 8:00 CET."
+    },
+    {
+     "tipo": "nuevo",
+     "area": "sistema",
+     "clase": null,
+     "titulo": "Opción de números de daño por golpe",
+     "detalle": "En Ajustes > Info Display se añade Floater Properties para elegir si se muestran los números de cada golpe.",
+     "importante": false,
+     "titulo_en": "Per-hit damage floater option",
+     "detalle_en": "Settings > Info Display gets a Floater Properties option to choose whether floaters are shown for each hit."
+    },
+    {
+     "tipo": "arreglo",
+     "area": "contenido",
+     "clase": null,
+     "titulo": "Botín de Nutah y Resana",
+     "detalle": "Se arregla que el botín de los jefes de campo High Overseer Nutah y Advisor Resana estuviera intercambiado entre ellos.",
+     "importante": true,
+     "titulo_en": "Nutah and Resana loot",
+     "detalle_en": "Fixed the loot rewards of field bosses High Overseer Nutah and Advisor Resana being swapped with each other."
+    },
+    {
+     "tipo": "arreglo",
+     "area": "sistema",
+     "clase": null,
+     "titulo": "Otros arreglos",
+     "detalle": "La ventana de minichat fija se guarda por personaje, se corrige el solape visual del peto Black Kitty con la capa Vulpine Sunshower en personajes femeninos y vuelve a verse el texto de guía en algunas misiones de Verteron y Altgard.",
+     "importante": false,
+     "titulo_en": "Other fixes",
+     "detalle_en": "The always-on mini chat setting is saved per character, the visual overlap of the Black Kitty breastplate and Vulpine Sunshower cloak on female characters is fixed, and guidance text shows again in some Verteron and Altgard quest stages."
+    },
+    {
+     "tipo": "cambio",
+     "area": "contenido",
+     "clase": null,
+     "titulo": "Reajuste de emparejamiento del Abismo",
+     "detalle": "El próximo reajuste de emparejamiento de servidores del Abismo y Spacetime Rift será el 16 de diciembre (CET).",
+     "importante": false,
+     "titulo_en": "Abyss matchmaking adjustment",
+     "detalle_en": "The next Abyss and Spacetime Rift server matchmaking adjustment takes place on December 16 (CET)."
+    }
+   ]
+  },
+  {
    "region": "KR",
    "fecha": "2026-12-09",
    "url": "https://aion2.plaync.com/ko-kr/board/update/view?articleId=6b181c7e2882fec9dc91af86",
