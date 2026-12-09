@@ -1,7 +1,7 @@
 {
- "version": "202612082036",
- "fecha": "2026-12-08T20:36:00",
- "notas": "Parche del 2026-12-09: KR, Muspel más fácil y ajustes de clases",
+ "version": "202612091338",
+ "fecha": "2026-12-09T13:38:57",
+ "notas": "Parche del 2026-12-09: energía Odyle a kina y opción de números de daño",
  "archivos": [
   "comun.db.gz",
   "parches.json",
