@@ -3,6 +3,169 @@
  "parches": [
   {
    "region": "EU",
+   "fecha": "2026-12-11",
+   "titulo": "Vista previa de la Temporada 2: Brawler, entrada por CP y nuevos huecos",
+   "url": "https://aion2.plaync.com/en-us/board/notice/view?articleId=6b1c01e04e6662e14249edd3",
+   "resumen": "Anuncio de NC. Todo lo que iba a contar el directo cancelado: la Temporada 2 empieza el 16 de diciembre con la clase Brawler, entrada a mazmorras por Poder de combate en vez de nivel de objeto, un sexto hueco de Arcana, un nuevo tablero de Daevanion, el broche como nuevo hueco de equipo y nuevas mazmorras hasta febrero. Fechas y requisitos pueden cambiar.",
+   "titulo_en": "Season 2 preview: Brawler, CP-based entry and new slots",
+   "resumen_en": "NC announcement. Everything the cancelled showcase was going to cover: Season 2 starts on December 16 with the Brawler class, dungeon entry by Combat Power instead of item level, a sixth Arcana slot, a new Daevanion board, the brooch as a new gear slot and new dungeons through February. Dates and requirements may change.",
+   "cambios": [
+    {
+     "tipo": "cambio",
+     "area": "sistema",
+     "clase": null,
+     "titulo": "Entrada por Poder de combate desde el 16 de diciembre",
+     "detalle": "Expediciones, Trascendencia, el Santuario y la Prueba de Ascensión pedirán Poder de combate en vez de nivel de objeto. Las primeras mazmorras de la Temporada 2 abren con 180K y basta con contenido de la Temporada 1. Entradas previstas: Cradle of Nihility y Submerged Life Temple 180K (16 dic), Dying Dramata's Nest 180K (23 dic), Abismo medio unos 200K (30 dic), Hall of Illusion y Azure Breath Island 200K (13 y 20 ene), Chalice of Muspel 280K en fácil (27 ene) y Mirror of Scarlet Desire 240K (3 feb).",
+     "importante": true,
+     "titulo_en": "Combat Power entry from December 16",
+     "detalle_en": "Expeditions, Transcendence, the Sanctuary and the Ascension Trial will check Combat Power instead of item level. Season 2's first dungeons open at 180K and Season 1 content is enough to get there. Planned entry: Cradle of Nihility and Submerged Life Temple 180K (Dec 16), Dying Dramata's Nest 180K (Dec 23), Middle Abyss around 200K (Dec 30), Hall of Illusion and Azure Breath Island 200K (Jan 13 and 20), Chalice of Muspel 280K on Easy (Jan 27) and Mirror of Scarlet Desire 240K (Feb 3)."
+    },
+    {
+     "tipo": "nuevo",
+     "area": "clase",
+     "clase": "Brawler",
+     "titulo": "Nueva clase: Brawler",
+     "detalle": "Cuerpo a cuerpo con guanteletes. Cada golpe llena la barra de Furia; al gastarla entra en Rampage (más velocidad, más daño y resistencia en PvE). Cada cuenta recibe un quinto hueco de personaje gratis.",
+     "importante": true,
+     "titulo_en": "New class: Brawler",
+     "detalle_en": "Melee fighter with gauntlets. Every hit builds Rage; spending it enters Rampage (faster attacks, more damage and PvE resistance). Every account gets a fifth free character slot."
+    },
+    {
+     "tipo": "nuevo",
+     "area": "sistema",
+     "clase": null,
+     "titulo": "Sexto hueco de Arcana: Balanza (16 dic)",
+     "detalle": "Con seis huecos se pueden llevar a la vez un set de cuatro y otro de dos. Llegan cinco efectos de set nuevos: Frenzy, Purity, Punishment, Protection e Indomitable.",
+     "importante": true,
+     "titulo_en": "Sixth Arcana slot: Scales (Dec 16)",
+     "detalle_en": "With six slots you can run a four-piece and a two-piece set at the same time. Five new set effects: Frenzy, Purity, Punishment, Protection and Indomitable."
+    },
+    {
+     "tipo": "nuevo",
+     "area": "sistema",
+     "clase": null,
+     "titulo": "Tablero de Daevanion de Marchutan",
+     "detalle": "Nodos centrales de aumento de daño de arma y tolerancia al daño de arma. Los tableros actuales se mantienen; con fragmentos (no comerciables) se desbloquea hasta un 70 % del tablero. Reiniciar cuesta kina ligada.",
+     "importante": true,
+     "titulo_en": "Marchutan Daevanion board",
+     "detalle_en": "Core nodes for Weapon Damage Boost and Weapon Damage Tolerance. Existing boards stay; fragments (not tradeable) unlock up to about 70% of the board. Resetting costs bound Kina."
+    },
+    {
+     "tipo": "nuevo",
+     "area": "objeto",
+     "clase": null,
+     "titulo": "Nuevo hueco de equipo: broche (13 ene)",
+     "detalle": "Los broches caen en Hall of Illusion y Azure Breath Island en modo normal y difícil.",
+     "importante": true,
+     "titulo_en": "New gear slot: brooch (Jan 13)",
+     "detalle_en": "Brooches drop in Hall of Illusion and Azure Breath Island on Normal and Hard Mode."
+    },
+    {
+     "tipo": "nuevo",
+     "area": "contenido",
+     "clase": null,
+     "titulo": "Nuevas mazmorras de la Temporada 2",
+     "detalle": "Expediciones Cradle of Nihility (16 dic), Dying Dramata's Nest (23 dic), Hall of Illusion (13 ene) y Azure Breath Island (20 ene) en normal y difícil, con equipo heroico al que se puede pasar el equipo único. Trascendencia Submerged Life Temple (16 dic) y Mirror of Scarlet Desire (3 feb). Raid de santuario de 10 jugadores Chalice of Muspel (27 ene). En expediciones el Odyle llega con el cubo de recompensa.",
+     "importante": true,
+     "titulo_en": "New Season 2 dungeons",
+     "detalle_en": "Expeditions Cradle of Nihility (Dec 16), Dying Dramata's Nest (Dec 23), Hall of Illusion (Jan 13) and Azure Breath Island (Jan 20) on Normal and Hard, with Heroic gear you can transfer Unique gear into. Transcendence Submerged Life Temple (Dec 16) and Mirror of Scarlet Desire (Feb 3). 10-player sanctuary raid Chalice of Muspel (Jan 27). In Expeditions the Odyle now comes with the reward cube."
+    },
+    {
+     "tipo": "nuevo",
+     "area": "contenido",
+     "clase": null,
+     "titulo": "Abismo medio y Outland (30 dic)",
+     "detalle": "El Abismo medio es una capa nueva donde se lucha en el suelo, sin volar. Outland es un battle royale PvP de 100 jugadores desde nivel 45 en el que todos empiezan igualados, sin importar equipo ni CP. Desde el 16 de diciembre, en el Corredor del Abismo cada facción entra desde su base y las recompensas salen de cofres.",
+     "importante": false,
+     "titulo_en": "Middle Abyss and Outland (Dec 30)",
+     "detalle_en": "The Middle Abyss is a new layer where fighting happens on the ground, with no flying. Outland is a 100-player PvP battle royale from level 45 where everyone starts equalized, regardless of gear or CP. From December 16, in the Abyss Corridor each faction enters from its own base and rewards come from chests."
+    },
+    {
+     "tipo": "cambio",
+     "area": "sistema",
+     "clase": null,
+     "titulo": "Qué se conserva y qué se reinicia",
+     "detalle": "Personajes, equipo, Arcana, alas y aspectos se conservan, igual que los tickets de mazmorra y la energía Odyle cargada. Las monedas de juramento y las del pase Daeva se reinician: gástalas antes del 16 de diciembre. Las monedas de la Temporada 2 valen hasta el 10 de marzo de 2027. El ranking del Abismo se reinicia a mitad de temporada con recompensas por cada mitad.",
+     "importante": true,
+     "titulo_en": "What carries over and what resets",
+     "detalle_en": "Characters, gear, Arcana, wings and skins carry over, along with dungeon tickets and charged Odyle Energy. Oath Coins and Daeva Pass Shop Coins reset: spend them before December 16. Season 2 coins stay usable until March 10, 2027. The Abyss ranking restarts halfway through the season with rewards for each half."
+    },
+    {
+     "tipo": "nuevo",
+     "area": "sistema",
+     "clase": null,
+     "titulo": "Ayudas de progreso y housing",
+     "detalle": "Tres ayudas de progreso por cuenta (desde nivel 10) para nuevos personajes o el principal, incluido equipo de apoyo y un ticket para completar misiones regionales tras el nivel 45. Housing el 13 de enero: finca por 1 millón de kina ligada, sin estadísticas ni CP.",
+     "importante": false,
+     "titulo_en": "Growth support and housing",
+     "detalle_en": "Three Growth Supports per account (from level 10) for new characters or your main, including support gear and a ticket to complete regional quests after level 45. Housing on January 13: an estate for 1 million bound Kina, with no stats or CP."
+    },
+    {
+     "tipo": "nuevo",
+     "area": "evento",
+     "clase": null,
+     "titulo": "Código de regalo SEASON2CELEBRATION",
+     "detalle": "Se canjea en el juego entre el 11 de diciembre y el mantenimiento del 10 de marzo de 2027. Incluye, entre otros, un vale de la Forja del Abismo y piedras de resurrección.",
+     "importante": false,
+     "titulo_en": "Gift code SEASON2CELEBRATION",
+     "detalle_en": "Redeem it in game between December 11 and the March 10, 2027 maintenance. It includes, among other things, an Abyssal Forge Reward Voucher and Resurrection Spiritstones."
+    }
+   ]
+  },
+  {
+   "region": "EU",
+   "fecha": "2026-12-11",
+   "titulo": "Más sanciones contra el RMT y kina negativa",
+   "url": "https://aion2.plaync.com/en-us/board/notice/view?articleId=6b1bfad8b91033e0fd94670a",
+   "resumen": "Anuncio de NC. Las sanciones de kina negativa contra el comercio con dinero real seguirán por oleadas, también sobre cuentas ya sancionadas. Las cuentas con kina negativa no recibirán las recompensas de ranking de la Temporada 1 y no podrán entrar al Abismo ni a la Arena cuando esté listo.",
+   "titulo_en": "Stronger RMT enforcement and negative Kina",
+   "resumen_en": "NC announcement. Negative Kina penalties against real-money trading will continue in waves, including accounts already penalized. Accounts with a negative Kina balance will not receive Season 1 Ranking rewards and will be unable to enter the Abyss or Arena once it is ready.",
+   "cambios": [
+    {
+     "tipo": "cambio",
+     "area": "sistema",
+     "clase": null,
+     "titulo": "Sin recompensas de ranking con kina negativa",
+     "detalle": "Las cuentas con saldo de kina negativo no recibirán las recompensas de ranking de la Temporada 1. Saldar la deuda no cierra la investigación.",
+     "importante": true,
+     "titulo_en": "No ranking rewards with negative Kina",
+     "detalle_en": "Accounts with a negative Kina balance will not receive Season 1 Ranking rewards. Clearing the balance does not close the investigation."
+    },
+    {
+     "tipo": "nuevo",
+     "area": "sistema",
+     "clase": null,
+     "titulo": "Bloqueo de Abismo y Arena (en desarrollo)",
+     "detalle": "Las cuentas con kina negativa no podrán entrar al Abismo ni a la Arena hasta saldarla. NC dará la fecha cuando esté listo.",
+     "importante": false,
+     "titulo_en": "Abyss and Arena lockout (in development)",
+     "detalle_en": "Accounts with negative Kina will be unable to enter the Abyss or Arena until it is cleared. NC will share the date when it is ready."
+    }
+   ]
+  },
+  {
+   "region": "EU",
+   "fecha": "2026-12-10",
+   "titulo": "Parche de cliente: mejoras de estabilidad",
+   "url": "https://aion2.plaync.com/en-us/board/notice/view?articleId=6b1aa1219ae25c1233c1c9f6",
+   "resumen": "Nota oficial. Parche de cliente sin mantenimiento con arreglos para mejorar la estabilidad. Para aplicarlo hay que cerrar el juego, actualizar desde Steam o PURPLE y volver a entrar.",
+   "titulo_en": "Client patch: stability improvements",
+   "resumen_en": "Official note. Client patch without maintenance, with fixes to improve stability. To apply it, exit the game, update through Steam or PURPLE and start it again.",
+   "cambios": [
+    {
+     "tipo": "arreglo",
+     "area": "sistema",
+     "clase": null,
+     "titulo": "Estabilidad del cliente",
+     "detalle": "Arreglos para mejorar la estabilidad del cliente del juego. Cierra el juego, actualiza desde Steam o PURPLE y vuelve a abrirlo.",
+     "importante": false,
+     "titulo_en": "Client stability",
+     "detalle_en": "Fixes to improve game client stability. Exit the game, update through Steam or PURPLE and start it again."
+    }
+   ]
+  },
+  {
+   "region": "EU",
    "fecha": "2026-12-09",
    "titulo": "Energía Odyle a kina y opción de números de daño",
    "url": "https://aion2.plaync.com/en-us/board/update/view?articleId=6b18b3763a907c0a3cccdf15",

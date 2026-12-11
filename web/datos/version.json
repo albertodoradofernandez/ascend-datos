@@ -1,7 +1,7 @@
 {
- "version": "202612091611",
- "fecha": "2026-12-09T16:11:47",
- "notas": "Semana del 2026-12-09: meta EU y KR al día tras el parche del 9 de diciembre (energía Odyle a kina, Muspel más fácil en KR)",
+ "version": "202612111739",
+ "fecha": "2026-12-11T17:39:24",
+ "notas": "Parche del 2026-12-11: vista previa Temporada 2, RMT y parche de cliente",
  "archivos": [
   "comun.db.gz",
   "parches.json",

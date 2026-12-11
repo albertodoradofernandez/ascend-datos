@@ -1,1 +1,1 @@
-var e={};function t(_0x58da41){e=_0x58da41;}export{e as payload,t as set_payload};
+var e={};function t(_0x132ef4){e=_0x132ef4;}export{e as payload,t as set_payload};
