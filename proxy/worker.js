@@ -20,9 +20,10 @@ async function proxy(req, ctx, d, ruta) {
     let resp;
     try {
       resp = await fetch(arriba.toString(), {
-        redirect: 'error',
+        redirect: 'manual', // Workers rejects 'error' with this compatibility date
         headers: { 'User-Agent': 'Ascend-Web/1.0', Accept: 'application/json', Referer: 'https://aion2.plaync.com/' },
       });
+      if (resp.status >= 300 && resp.status < 400) throw new Error('redirect');
     } catch {
       return new Response('Error de la API oficial', { status: 502, headers: { 'Cache-Control': 'no-store' } });
     }
