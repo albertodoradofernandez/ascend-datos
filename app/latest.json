@@ -1,11 +1,11 @@
 {
- "version": "1.6.2",
- "notes": "Los lectores de pantalla indican qué sección está abierta en el menú principal.",
- "pub_date": "2026-12-06T11:16:55Z",
+ "version": "1.6.3",
+ "notes": "Contacto del creador en Ajustes.",
+ "pub_date": "2026-12-14T19:31:19Z",
  "platforms": {
   "windows-x86_64": {
-   "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSTmVsRk8xVkhiQXpGN082ZzFjWnpkZjc2ZTNqU0paTFk4TXQ4SGpCdVhuMDJTQnV6Q0tOS2lBZVB5WTBBSmR2cEptaURiY0VFTU9vRUtSTmNVSk1NeHQrRCswTHNHY0FjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTMxNjc5CWZpbGU6QXNjZW5kXzEuNi4yX3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjYuMgpJTllFMFVTK25oeSttdmxxUis0YkJFM0NPbHVsVU9qZVI2bDQydmgyYjRzVmZ4WWFzM0ZiM1VaYzVZY09Bam1CQUFuaFhpVGl5ZGNmb3JvanRhQ3ZBQT09Cg==",
-   "url": "https://github.com/albertodoradofernandez/ascend-datos/releases/download/v1.6.2/Ascend_1.6.2_x64-setup.exe"
+   "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSTmVsRk8xVkhiQXhtY2xNczI5VlFQTTVGNGNwWW1zdjUyZ2pNd2hKMWVGbVVoYlRvZjNsSTRKL1E1ZHV5MmowN09KWlVPTCs4VG9OaVp0YU9GbVdXTjQvSkFOSk9CS3dRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Mjc2NjczCWZpbGU6QXNjZW5kXzEuNi4zX3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjYuMwp3c1ZQQitwVnRxYW1jSFRTd2ZXV0tzMFBLRGJEZlU1Q2JXUTYvNUxuWWpjRzlKeGJlYnFPT0N0OEliL0lxYVFsVk1jaXphMG9iVEI0Y1E3QkhJQS9BZz09Cg==",
+   "url": "https://github.com/albertodoradofernandez-sys/ascend-datos/releases/download/v1.6.3/Ascend_1.6.3_x64-setup.exe"
   }
  }
 }
