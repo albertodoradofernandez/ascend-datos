@@ -4,7 +4,7 @@
 App gratuita para Windows que compara tu personaje con el top de tu clase y te dice qué mejorar primero.</p>
 
 <p align="center">
-  <a href="https://github.com/albertodoradofernandez-sys/ascend-datos/releases/latest"><img src="https://img.shields.io/badge/Download%20%2F%20Descargar-Windows-F5003D?style=for-the-badge&logo=windows" alt="Download"></a>
+  <a href="https://github.com/albertodoradofernandez/ascend-datos/releases/latest"><img src="https://img.shields.io/badge/Download%20%2F%20Descargar-Windows-F5003D?style=for-the-badge&logo=windows" alt="Download"></a>
 </p>
 
 ---
@@ -12,7 +12,7 @@ App gratuita para Windows que compara tu personaje con el top de tu clase y te d
 ## English
 
 ### How to install
-1. Click the red **Download** button above (or go to [Releases](https://github.com/albertodoradofernandez-sys/ascend-datos/releases/latest)).
+1. Click the red **Download** button above (or go to [Releases](https://github.com/albertodoradofernandez/ascend-datos/releases/latest)).
 2. Under **Assets**, click **`Ascend_x.x.x_x64-setup.exe`** to download it.
    *Don't download "Source code": that's not the app.*
 3. Open the file. Windows may show **"Windows protected your PC"** (it's a small app without a paid certificate): click **More info → Run anyway**.
@@ -26,7 +26,7 @@ The app **updates itself**: when there's a new version it asks you, and the top-
 - **Daevanion planner:** your boards with the in-game frames, plus an «Auto» button that builds the best board for your points.
 - **Head to head:** compare yourself with anyone, slot by slot.
 - Rotation and macro, collections, ranking, patch notes. English and Spanish.
-- Also in your browser: https://ascend.albertodoradofernandez.workers.dev
+- Also in your browser: https://ascend.albertodoradofernandez.workers.dev/about/
 
 ### Is it safe?
 - It only uses **NCSOFT's official public character API** (the same data as the official website).
@@ -38,7 +38,7 @@ The app **updates itself**: when there's a new version it asks you, and the top-
 ## Español
 
 ### Cómo instalarla
-1. Pulsa el botón rojo **Download / Descargar** de arriba (o entra en [Releases](https://github.com/albertodoradofernandez-sys/ascend-datos/releases/latest)).
+1. Pulsa el botón rojo **Download / Descargar** de arriba (o entra en [Releases](https://github.com/albertodoradofernandez/ascend-datos/releases/latest)).
 2. En **Assets**, pulsa **`Ascend_x.x.x_x64-setup.exe`** para descargarlo.
    *No bajes «Source code»: eso no es la app.*
 3. Ábrelo. Puede salir **«Windows protegió su PC»** (es una app pequeña sin certificado de pago): pulsa **Más información → Ejecutar de todas formas**.
@@ -52,7 +52,7 @@ La app **se actualiza sola**: cuando hay versión nueva te avisa, y los datos de
 - **Planificador de Daevanion:** tus tableros con los marcos del juego y un botón «Auto» que monta el mejor tablero para tus puntos.
 - **Cara a cara:** compárate con quien quieras, pieza a pieza.
 - Rotación y macro, colecciones, ranking y parches. En español e inglés.
-- También en el navegador: https://ascend.albertodoradofernandez.workers.dev
+- También en el navegador: https://ascend.albertodoradofernandez.workers.dev/about/
 
 ### ¿Es segura?
 - Solo usa la **API pública oficial de NCSOFT** (los mismos datos que la web oficial).
