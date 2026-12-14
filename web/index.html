@@ -1,6 +1,7 @@
 <!doctype html>
 <html lang="es">
   <head>
+<script>try{if(location.pathname==='/'&&!location.search&&!Object.keys(localStorage).some(function(k){return k.indexOf('ascend.')===0&&k!=='ascend.web.idioma'}))location.replace('/about/')}catch(e){}</script>
     <meta charset="utf-8" />
     <link rel="icon" href="/favicon.png" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -11,6 +12,13 @@
       (function () {
         try {
           var q = new URLSearchParams(location.search);
+          // From the start page (/about/): ?pj=<name>&region=<region>&lang=<es|en> or ?abrir. The welcome tour is skipped.
+          if (q.has('pj') || q.has('abrir')) {
+            localStorage.setItem('ascend.recorrido.visto', '1');
+            var s = JSON.parse(localStorage.getItem('ascend.ajustes') || '{}');
+            var l = q.get('lang') || localStorage.getItem('ascend.web.idioma');
+            if (l === 'en' || l === 'es') { s.idioma = l; localStorage.setItem('ascend.ajustes', JSON.stringify(s)); }
+          }
           if (!q.has('demo')) return;
           sessionStorage.setItem('ascend.demo', '1');
           localStorage.setItem('ascend.recorrido.visto', '1');
@@ -30,7 +38,7 @@
 		<link href="/_app/immutable/chunks/Dclc9LR0.js" rel="modulepreload">
 		<link href="/_app/immutable/chunks/BwH3Ywof.js" rel="modulepreload">
 		<link href="/_app/immutable/chunks/hId2gget.js" rel="modulepreload">
-		<link href="/_app/immutable/entry/app.Tk8MydSO.js" rel="modulepreload">
+		<link href="/_app/immutable/entry/app.9Q-7scU9.js" rel="modulepreload">
 		<link href="/_app/immutable/nodes/0.BrNiywVe.js" rel="modulepreload">
 		<link href="/_app/immutable/chunks/BaexqQ69.js" rel="modulepreload">
 		<link href="/_app/immutable/chunks/D0vtPLhM.js" rel="modulepreload">
@@ -50,16 +58,16 @@
     <div style="display: contents">
 			<script>
 				{
-					__sveltekit_1b3nfma = {
+					__sveltekit_5gaukc = {
 						base: "",
-						version: "1797007181088"
+						version: "1797276265672"
 					};
 
 					const element = document.currentScript.parentElement;
 
 					import("/_app/immutable/entry/start.6RyiFb7l.js").then(async (kit) => {
-						kit.init(__sveltekit_1b3nfma);
-						const app = await import("/_app/immutable/entry/app.Tk8MydSO.js");
+						kit.init(__sveltekit_5gaukc);
+						const app = await import("/_app/immutable/entry/app.9Q-7scU9.js");
 						kit.start(app, element);
 					});
 				}
