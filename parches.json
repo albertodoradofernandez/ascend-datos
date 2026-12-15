@@ -2,6 +2,178 @@
  "fuente": "Resumen de las notas oficiales de NC (y aion2hub.com para Corea), revisado el 2026-11-24.",
  "parches": [
   {
+   "region": "KR",
+   "fecha": "2026-12-16",
+   "url": "https://aion2.plaync.com/ko-kr/board/update/view?articleId=6b219538b91033e0fd946860",
+   "titulo": "Rastreador de combate, nuevo Corredor del Abismo y eventos de Navidad",
+   "titulo_en": "Combat tracker, new Abyss Corridor and Christmas events",
+   "resumen": "Nota oficial. Llega un rastreador de recargas y efectos en el HUD, el Corredor del Abismo tras la batalla de artefactos pasa a cofres con llaves, baja el daño del miasma en el Abyss Outland, el bloqueo PvP deja de subir con el bloqueo normal, cambian varias recompensas de fragmentos de estigma y empiezan los eventos de Navidad.",
+   "resumen_en": "Official note. A cooldown and effect tracker arrives on the HUD, the Abyss Corridor after the artifact battle now uses chests and keys, miasma damage in the Abyss Outland goes down, PvP block no longer scales with normal block, several Stigma shard rewards change and the Christmas events start.",
+   "cambios": [
+    {
+     "tipo": "nuevo",
+     "area": "sistema",
+     "clase": null,
+     "titulo": "Rastreador de información de combate",
+     "detalle": "Nuevo botón en el HUD para mostrar la recarga de las habilidades activas que elijas y la duración de efectos propios y perjudiciales del objetivo, en iconos o barras, con avisos sonoros al aplicarse o al ir a caducar. Se quitan los avisos de recarga y estados exclusivos de cada clase.",
+     "importante": true,
+     "titulo_en": "Combat info tracker",
+     "detalle_en": "New HUD button to show the cooldown of chosen active skills and the duration of your buffs and target debuffs, as icons or bars, with sound alerts when applied or about to expire. The old class specific cooldown and status alerts are removed."
+    },
+    {
+     "tipo": "cambio",
+     "area": "contenido",
+     "clase": null,
+     "titulo": "Corredor del Abismo con cofres y llaves",
+     "detalle": "Tras la batalla de artefactos hay un único Corredor en el piso inferior y otro en el medio de Eresh Chaos, con acceso desde un botón del HUD en la base de tu facción. Dentro hay Cofres del Abismo (puntos de Abismo y kina) que se abren con llaves: 2 por artefacto de tu facción y 1 por artefacto enemigo, aunque no hayas participado. Sales al gastar las llaves o a los 5 minutos.",
+     "importante": true,
+     "titulo_en": "Abyss Corridor with chests and keys",
+     "detalle_en": "After the artifact battle there is a single Corridor on the lower floor and another on the middle floor of Chaos Eresh, entered from a HUD button at your faction base. Inside are Abyss Chests (Abyss Points and kinah) opened with keys: 2 per artifact your faction holds and 1 per enemy artifact, even if you did not take part. You leave when the keys run out or after 5 minutes."
+    },
+    {
+     "tipo": "nerf",
+     "area": "contenido",
+     "clase": null,
+     "titulo": "Menos daño de miasma en el Abyss Outland",
+     "detalle": "El daño del miasma de los pisos medio y superior baja un poco, pero la máscara antigás especial pierde eficacia en esos pisos.",
+     "importante": false,
+     "titulo_en": "Less miasma damage in the Abyss Outland",
+     "detalle_en": "Miasma damage on the middle and upper floors goes down slightly, but the special gas mask is less effective there."
+    },
+    {
+     "tipo": "cambio",
+     "area": "sistema",
+     "clase": null,
+     "titulo": "El bloqueo PvP ya no sube con el bloqueo normal",
+     "detalle": "El bloqueo PvP y la penetración de bloqueo PvP dejan de verse afectados por los aumentos de bloqueo y de penetración de bloqueo. Además, los cálculos entre amplificación y resistencia ya no pueden dar valores negativos.",
+     "importante": true,
+     "titulo_en": "PvP block no longer scales with normal block",
+     "detalle_en": "PvP block and PvP block penetration are no longer affected by block increase and block penetration increase. Amplification versus resistance calculations can no longer give negative values."
+    },
+    {
+     "tipo": "cambio",
+     "area": "objeto",
+     "clase": null,
+     "titulo": "Cambios en recompensas de estigma y Daevanion",
+     "detalle": "Se quita el fragmento de estigma inestable de las recompensas aleatorias de Expedición, cubos de Trascendencia, Despertar, cubos ocultos y órdenes del Abismo, y los fragmentos de rastro de Ariel, Marchutan y Yustiel de Expedición, Trascendencia y Despertar. A cambio, las órdenes del Abismo dan piedras del Abismo superiores, el Despertar da fragmentos de piedra de ruptura heroica y el fragmento de estigma de las tiendas de Pesadilla y Shugo Festa ya no tiene límite.",
+     "importante": false,
+     "titulo_en": "Stigma and Daevanion reward changes",
+     "detalle_en": "Unstable Stigma Shard is removed from the random rewards of Expedition, Transcendence cubes, Awakening, hidden cubes and Abyss orders, and Ariel, Marchutan and Yustiel trace fragments are removed from Expedition, Transcendence and Awakening. In return, Abyss orders give superior Abyss stones, Awakening gives heroic breakthrough stone fragments and the Stigma Shard in the Nightmare and Shugo Festa shops has no purchase limit."
+    },
+    {
+     "tipo": "nuevo",
+     "area": "objeto",
+     "clase": null,
+     "titulo": "Órdenes especiales de Daevanion y estigma",
+     "detalle": "Los mercaderes de órdenes de Verteron y Altgard venden una vez por personaje dos órdenes especiales que dan un pase de crecimiento de Daevanion (Yustiel, Ariel o Marchutan al máximo) y un pase de fragmento de estigma II. Solo funcionan si tus puntos están por debajo de cierto nivel.",
+     "importante": false,
+     "titulo_en": "Special Daevanion and Stigma orders",
+     "detalle_en": "The order merchants in Verteron and Altgard sell, once per character, two special orders that give a Daevanion growth pass (Yustiel, Ariel or Marchutan to max) and a Stigma Shard II pass. They only work if your points are below a set level."
+    },
+    {
+     "tipo": "arreglo",
+     "area": "clase",
+     "clase": "Spiritmaster",
+     "titulo": "Absorción con 45 s de recarga en vez de 30",
+     "detalle": "Se corrige que Absorción tuviera 45 segundos de recarga en lugar de 30.",
+     "importante": false,
+     "titulo_en": "Absorption had 45 s cooldown instead of 30",
+     "detalle_en": "Fixes Absorption having a 45 second cooldown instead of 30."
+    },
+    {
+     "tipo": "arreglo",
+     "area": "clase",
+     "clase": "Sorcerer",
+     "titulo": "Tormenta gélida: ralentización y duración",
+     "detalle": "En niveles 1 a 4 la ralentización duraba 3 segundos y en niveles 1 a 14 la tormenta duraba 10 segundos; se corrige y la descripción muestra la duración de la ralentización.",
+     "importante": false,
+     "titulo_en": "Frost storm slow and duration",
+     "detalle_en": "At levels 1 to 4 the slow lasted 3 seconds and at levels 1 to 14 the storm lasted 10 seconds; this is fixed and the tooltip now shows the slow duration."
+    },
+    {
+     "tipo": "arreglo",
+     "area": "habilidad",
+     "clase": null,
+     "titulo": "Habilidades principales que se cancelaban",
+     "detalle": "Se corrige que algunas habilidades principales se cancelaran, y mejoran los efectos visuales de invencibilidad e inmortalidad.",
+     "importante": false,
+     "titulo_en": "Main skills being cancelled",
+     "detalle_en": "Fixes some main skills being cancelled, and improves the visual effects of invincibility and immortality."
+    },
+    {
+     "tipo": "cambio",
+     "area": "sistema",
+     "clase": null,
+     "titulo": "Temporada y Trascendencia más claras",
+     "detalle": "La pantalla de temporada muestra el número de temporada, el tiempo restante, la mejor puntuación de ranking en lugar de la acumulada y las recompensas semanales del ranking por clase.",
+     "importante": false,
+     "titulo_en": "Clearer season and Transcendence screens",
+     "detalle_en": "The season screen shows the season number, time remaining, best ranking points instead of accumulated ones and the weekly class ranking rewards."
+    },
+    {
+     "tipo": "cambio",
+     "area": "contenido",
+     "clase": null,
+     "titulo": "Aviso de cierre en mazmorras de grupo",
+     "detalle": "Tras completar una mazmorra de grupo se muestra cuánto falta para que cierre, con avisos a 60, 30, 20 y 10 segundos; después no hay recompensas y te expulsa. También se ven mejor los avisos de área de jefes en Ruinas de Erakus, Cáliz de Muspel y Llanura de las Lamentaciones.",
+     "importante": false,
+     "titulo_en": "Party dungeon closing countdown",
+     "detalle_en": "After clearing a party dungeon a countdown to closing is shown, with alerts at 60, 30, 20 and 10 seconds; after that there are no rewards and you are removed. Boss area warnings are also easier to see in Erakus Ruins, Muspel's Grail and Lamentation Snowfield."
+    },
+    {
+     "tipo": "nuevo",
+     "area": "sistema",
+     "clase": null,
+     "titulo": "Logros de equipo de jefes y mejoras de vivienda",
+     "detalle": "Nuevos logros por conseguir equipo de jefes de legión y dragones (el cálculo retroactivo se ha aplazado). En la vivienda se pueden teñir objetos, agrupar coleccionables y colocar sets completos.",
+     "importante": false,
+     "titulo_en": "Boss gear achievements and housing upgrades",
+     "detalle_en": "New achievements for obtaining legion boss and dragon gear (the retroactive credit has been postponed). Housing lets you dye objects, group collectibles and place full sets."
+    },
+    {
+     "tipo": "nuevo",
+     "area": "evento",
+     "clase": null,
+     "titulo": "Eventos de invierno y Navidad",
+     "detalle": "Hasta el 30 de diciembre: buff de Navidad con 25 de ataque PvE y 50 de precisión PvE durante 60 minutos, misión de Santa con traje, misiones de temporada que dan cascabeles para la tienda del evento (cofre de equipo de Corazón de Lava, energía Odyle y más) y cofres de regalo en los pueblos. Dos registros de asistencia de invierno duran hasta el 6 y el 20 de enero.",
+     "importante": true,
+     "titulo_en": "Winter and Christmas events",
+     "detalle_en": "Until 30 December: Christmas buff with 25 PvE attack and 50 PvE accuracy for 60 minutes, a Santa quest with costume, season missions that give jingle bells for the event shop (Lava Heart gear box, Odyle energy and more) and gift chests in towns. Two winter attendance events last until 6 and 20 January."
+    }
+   ]
+  },
+  {
+   "region": "EU",
+   "fecha": "2026-12-15",
+   "url": "https://aion2.plaync.com/en-us/board/notice/view?articleId=6b20908843f713ed93708f3d",
+   "titulo": "Protección contra salas falsas en la búsqueda de grupo",
+   "titulo_en": "Protection against fake rooms in party recruitment",
+   "resumen": "Anuncio de NC. Con el mantenimiento del 16 de diciembre llega un sistema que impide temporalmente crear salas de grupo a cuentas con uso anómalo, varias cuentas que crean salas y entran en bucle o salas de anuncios, en Expedición, Trascendencia y Santuario.",
+   "resumen_en": "NC announcement. With the 16 December maintenance a system arrives that temporarily blocks creating party rooms for accounts with abnormal usage, multiple accounts repeatedly creating rooms and entering, or advertising rooms, in Expedition, Transcendence and Sanctuary.",
+   "cambios": [
+    {
+     "tipo": "nuevo",
+     "area": "sistema",
+     "clase": null,
+     "titulo": "Sistema de protección en la búsqueda de grupo",
+     "detalle": "Al crear una sala de mazmorra de grupo se revisa el uso de la cuenta. Si se detecta un entorno o patrón anómalo, varias cuentas que crean salas y entran repetidamente o salas de anuncios, se bloquea temporalmente crear salas públicas y privadas. Afecta a Expedición, Trascendencia y Santuario.",
+     "importante": true,
+     "titulo_en": "Party recruitment protection system",
+     "detalle_en": "When creating a party dungeon room the account usage is checked. If an abnormal device or pattern, multiple accounts repeatedly creating rooms and entering, or advertising rooms are detected, creating public and private rooms is temporarily blocked. It applies to Expedition, Transcendence and Sanctuary."
+    },
+    {
+     "tipo": "cambio",
+     "area": "sistema",
+     "clase": null,
+     "titulo": "Qué pasa si te bloquean",
+     "detalle": "Puedes seguir uniéndote a salas de otros, con aprobación, a grupos en curso o entrando en grupo. El botón «Crear sala» aparece desactivado y el bloqueo se quita solo tras un tiempo si deja de detectarse el uso anómalo.",
+     "importante": false,
+     "titulo_en": "What happens if you are restricted",
+     "detalle_en": "You can still join other rooms, with approval, join parties in progress or enter as a party. The Create Room button is disabled and the restriction lifts on its own after a while once abnormal usage stops."
+    }
+   ]
+  },
+  {
    "region": "EU",
    "fecha": "2026-12-15",
    "url": "https://aion2.plaync.com/en-us/board/notice/view?articleId=6b20af2537ab6c8b52ef37f1",
