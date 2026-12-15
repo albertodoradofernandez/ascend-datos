@@ -1,7 +1,7 @@
 {
- "version": "202612111739",
- "fecha": "2026-12-11T17:39:24",
- "notas": "Parche del 2026-12-11: vista previa Temporada 2, RMT y parche de cliente",
+ "version": "202612151240",
+ "fecha": "2026-12-15T12:40:33",
+ "notas": "Parche del 2026-12-15: recompensa del primer puesto de Trascendencia para todos",
  "archivos": [
   "comun.db.gz",
   "parches.json",
