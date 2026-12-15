@@ -3,6 +3,47 @@
  "parches": [
   {
    "region": "EU",
+   "fecha": "2026-12-15",
+   "url": "https://aion2.plaync.com/en-us/board/notice/view?articleId=6b20af2537ab6c8b52ef37f1",
+   "titulo": "Recompensa del primer puesto de Trascendencia para todos",
+   "titulo_en": "Transcendence first place reward for everyone",
+   "resumen": "Anuncio de NC. El juego decía que tras aparecer el jefe no se sumaban puntos por matar monstruos, pero sí se suman mientras se lucha contra Arcanis. Para no perjudicar a nadie, todos recibirán el título y el cosmético del primer puesto del ranking de Trascendencia de la Temporada 1.",
+   "resumen_en": "NC announcement. The game said monster kills stop giving points once the boss appears, but they still count while fighting Arcanis. So no one is put at a disadvantage, everyone gets the first place title and cosmetic of the Season 1 Transcendence Ranking.",
+   "cambios": [
+    {
+     "tipo": "nuevo",
+     "area": "objeto",
+     "clase": null,
+     "titulo": "Título y cosmético del primer puesto para todos",
+     "detalle": "Todos los jugadores reciben el título y el objeto cosmético reservados al primer puesto del ranking de Trascendencia de la Temporada 1, sea cual sea su puesto final. No hace falta subir puntos el último día.",
+     "importante": true,
+     "titulo_en": "First place title and cosmetic for everyone",
+     "detalle_en": "All players get the title and cosmetic item reserved for first place in the Season 1 Transcendence Ranking, whatever their final rank. No need to push points on the last day."
+    },
+    {
+     "tipo": "cambio",
+     "area": "evento",
+     "clase": null,
+     "titulo": "Recompensa extra por 1.800.000 puntos o más",
+     "detalle": "Quien acumule 1.800.000 puntos de ranking o más recibe como recompensa acumulada adicional la del segundo puesto, para no repetir la del primero que ya se da a todos.",
+     "importante": false,
+     "titulo_en": "Extra reward for 1,800,000 points or more",
+     "detalle_en": "Players with 1,800,000 Ranking Points or more get the second place rewards as their additional cumulative reward, to avoid duplicating the first place reward everyone already gets."
+    },
+    {
+     "tipo": "arreglo",
+     "area": "sistema",
+     "clase": null,
+     "titulo": "Error en la guía de puntos de ranking",
+     "detalle": "La guía del juego decía que matar monstruos no da puntos una vez aparece el jefe, pero sí los da durante el combate con Arcanis. NC trabajará en que la información del juego sea más precisa.",
+     "importante": false,
+     "titulo_en": "Ranking Points guide mistake",
+     "detalle_en": "The in-game guide said killing monsters gives no points once the boss appears, but it does during the fight with Arcanis. NC will work on more accurate in-game information."
+    }
+   ]
+  },
+  {
+   "region": "EU",
    "fecha": "2026-12-11",
    "titulo": "Vista previa de la Temporada 2: Brawler, entrada por CP y nuevos huecos",
    "url": "https://aion2.plaync.com/en-us/board/notice/view?articleId=6b1c01e04e6662e14249edd3",
