@@ -1,7 +1,7 @@
 {
- "version": "202612161258",
- "fecha": "2026-12-16T12:58:49",
- "notas": "Parche del 2026-12-16: Temporada 2, Brawler y emparejamiento de servidores",
+ "version": "202612161604",
+ "fecha": "2026-12-16T16:04:31",
+ "notas": "Semana del 2026-12-16: top EU y KR recalculados tras el inicio de la Temporada 2",
  "archivos": [
   "comun.db.gz",
   "parches.json",
