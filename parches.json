@@ -2,6 +2,268 @@
  "fuente": "Resumen de las notas oficiales de NC (y aion2hub.com para Corea), revisado el 2026-11-24.",
  "parches": [
   {
+   "region": "EU",
+   "fecha": "2026-12-16",
+   "titulo": "Temporada 2: Brawler, Cradle of Nihility y equipo heroico",
+   "url": "https://aion2.plaync.com/en-us/board/update/view?articleId=6b224500b91033e0fd9468f2",
+   "resumen": "Nota oficial. Arranca la Temporada 2 (hasta el 10 de marzo de 2027): nueva clase Brawler con puños, Expedición Cradle of Nihility, Trascendencia Submerged Life Temple con tres sets de Arcana nuevos, equipo heroico (Ancient Spirit, Noble Dragon y Horned Dragon), tablero de Daevanion de Marchutan y entrada a Expediciones y Trascendencia por CP. Cambios en el Abismo, Shugo Festival, Pesadilla (Layer II), campo de batalla nuevo y ajustes de habilidades de todas las clases.",
+   "titulo_en": "Season 2: Brawler, Cradle of Nihility and Heroic gear",
+   "resumen_en": "Official note. Season 2 starts (until March 10, 2027): new Brawler class with Fists, Cradle of Nihility Expedition, Submerged Life Temple Transcendence with three new Arcana sets, Heroic gear (Ancient Spirit, Noble Dragon and Horned Dragon), the Marchutan Daevanion board and Combat Power entry requirements for Expeditions and Transcendence. Changes to the Abyss, Shugo Festival, Nightmare (Layer II), a new battleground and skill adjustments for every class.",
+   "cambios": [
+    {
+     "tipo": "nuevo",
+     "area": "clase",
+     "clase": "Brawler",
+     "titulo": "Nueva clase: Brawler",
+     "detalle": "Llega el Brawler con su arma exclusiva, los puños (Fist). Los huecos de personaje gratis pasan de 4 a 5 (hasta 9 con los de pago). Su equipo sale en campo, Abismo, Expediciones, Shugo Festival y misiones, y los cofres de arma de Krao, Urugugu, Fire Temple y Ludra permiten elegir puños.",
+     "importante": true,
+     "titulo_en": "New class: Brawler",
+     "detalle_en": "The Brawler arrives with its exclusive weapon, the Fist. Free character slots go from 4 to 5 (up to 9 with paid ones). Its gear drops from fields, the Abyss, Expeditions, Shugo Festival and quests, and the Krao, Urugugu, Fire Temple and Ludra weapon chests let you pick Fists."
+    },
+    {
+     "tipo": "nuevo",
+     "area": "contenido",
+     "clase": null,
+     "titulo": "Expedición Cradle of Nihility",
+     "detalle": "Nueva Expedición en Normal (Frenzy a 5 min) y Difícil (Frenzy a 4 min, 3 resurrecciones por jugador en el jefe final). Da piezas del set heroico Ancient Spirit, armas y accesorios del set Afflicted Bakarma, fragmentos de Marchutan al 100 %, Rampaging Fearsome Mind, Wrathful Curse, alas y artwork. Pide 180K de CP en Normal y 220K en Difícil.",
+     "importante": true,
+     "titulo_en": "Cradle of Nihility Expedition",
+     "detalle_en": "New Expedition in Normal (5 min Frenzy) and Hard (4 min Frenzy, 3 revives per player on the final boss). It drops Ancient Spirit Heroic set pieces, Afflicted Bakarma weapons and accessories, Marchutan Fragments at 100%, Rampaging Fearsome Mind, Wrathful Curse, wings and artwork. It requires 180K CP on Normal and 220K on Hard."
+    },
+    {
+     "tipo": "nuevo",
+     "area": "contenido",
+     "clase": null,
+     "titulo": "Trascendencia Submerged Life Temple",
+     "detalle": "Nueva Trascendencia con tres niveles (Frenzy a 5 min) que pide 180K, 210K y 240K de CP. Da los nuevos sets de Arcana, recompensa garantizada (vale canjeable por un cofre de tesoros antiguos) y materiales de recolección. Deus Research Base y Shattered Arkanis pasan de 4 a 2 niveles y el tiempo límite de toda la Trascendencia sube de 30 minutos a 1 hora.",
+     "importante": true,
+     "titulo_en": "Submerged Life Temple Transcendence",
+     "detalle_en": "New Transcendence with three stages (5 min Frenzy) requiring 180K, 210K and 240K CP. It drops the new Arcana sets, a guaranteed reward (a voucher exchangeable for an Ancient Treasure chest) and gathering materials. Deus Research Base and Shattered Arkanis go from 4 to 2 stages and the time limit of every Transcendence rises from 30 minutes to 1 hour."
+    },
+    {
+     "tipo": "nuevo",
+     "area": "objeto",
+     "clase": null,
+     "titulo": "Nuevos sets de Arcana",
+     "detalle": "Llegan los sets Punishing Overture (daño PvE y a jefes), Protected Soul (curación, resistencia a estados y escudo) e Indomitable Dedication (tolerancia PvP y contra control), solo en Único y Épico y con hueco de Balanza. Dan el doble de puntos de extracción y XP pero piden el doble de XP para subir. Se añade redistribuir habilidades en Arcanas +5 (2 Mysterious Crystals y 100.000 kina por intento).",
+     "importante": true,
+     "titulo_en": "New Arcana sets",
+     "detalle_en": "The Punishing Overture (PvE and boss damage), Protected Soul (healing, status resist and a shield) and Indomitable Dedication (PvP and anti-CC tolerance) sets arrive, only in Unique and Epic grade and with a Scales slot. They give twice the extraction points and XP but need twice the XP to level. Skill redistribution is added for +5 Arcana (2 Mysterious Crystals and 100,000 Kina per try)."
+    },
+    {
+     "tipo": "nuevo",
+     "area": "objeto",
+     "clase": null,
+     "titulo": "Equipo heroico",
+     "detalle": "Nuevos sets heroicos: Ancient Spirit (Expedición, item level 110), Noble Dragon y Horned Dragon (artesanía por transferencia desde Wise y Ebony Dragon, 118; versión Splendent, 126). Todo el equipo heroico tiene una línea más de Soul Binding. Superior Transfer pasa piezas únicas a heroicas con una Transfer Stone (Heroic) y puede bajar el nivel de mejora (por ejemplo amplificación +5 único pasa a +20 heroico). El set único de Expedición T4 es item level 98.",
+     "importante": true,
+     "titulo_en": "Heroic gear",
+     "detalle_en": "New Heroic sets: Ancient Spirit (Expedition, item level 110), Noble Dragon and Horned Dragon (transfer crafting from Wise and Ebony Dragon, 118; Splendent version, 126). All Heroic gear has one extra Soul Binding line. Superior Transfer moves Unique pieces to Heroic with a Transfer Stone (Heroic) and may lower the enhancement level (for example Unique amplification +5 becomes Heroic +20). The Unique T4 Expedition set is item level 98."
+    },
+    {
+     "tipo": "nuevo",
+     "area": "sistema",
+     "clase": null,
+     "titulo": "Daevanion de Marchutan",
+     "detalle": "Nuevo tablero de Daevanion de Marchutan con varios stats, que se avanza con los fragmentos que dan las Expediciones.",
+     "importante": true,
+     "titulo_en": "Marchutan Daevanion",
+     "detalle_en": "New Marchutan Daevanion board with various stats, progressed with the fragments dropped in Expeditions."
+    },
+    {
+     "tipo": "cambio",
+     "area": "sistema",
+     "clase": null,
+     "titulo": "Entrada por CP en Temporada 2",
+     "detalle": "Expediciones y Trascendencia piden CP en vez de item level. Exploración: Draupnir 40K, Vakron 60K, Ferocious Horn Den 80K. Normal: de 40K (Krao, Draupnir) a 80K (Fire Temple, Horn Den). Difícil: 120K en las antiguas. Deus y Arkanis: 60K y 100K. La Prueba de Ascensión también pasa a CP y a 3 intentos por servidor a la semana.",
+     "importante": true,
+     "titulo_en": "Season 2 CP entry requirements",
+     "detalle_en": "Expeditions and Transcendence require Combat Power instead of item level. Exploration: Draupnir 40K, Vakron 60K, Ferocious Horn Den 80K. Normal: from 40K (Krao, Draupnir) to 80K (Fire Temple, Horn Den). Hard: 120K on the older ones. Deus and Arkanis: 60K and 100K. Ascension Trial also switches to CP and to 3 runs per server per week."
+    },
+    {
+     "tipo": "cambio",
+     "area": "sistema",
+     "clase": null,
+     "titulo": "Recompensas de Expedición y Odyle",
+     "detalle": "Normal y Difícil comparten puntos de recompensa garantizada y los cubos sin reclamar pasan de 10 a 20. Se quita la recolección de Odyle en Expediciones (va a los cubos). Termina el evento de energía Odyle: con Membership se gasta 2 veces por entrada y sin ella 1. Los vales de equipo garantizados de T1 a T3 se cambian por vales de Substance Change y parte de la kina de T3 pasa a ligada.",
+     "importante": true,
+     "titulo_en": "Expedition rewards and Odyle",
+     "detalle_en": "Normal and Hard share guaranteed reward points and unclaimed cubes go from 10 to 20. Odyle gathering is removed from Expeditions (it moves to the cubes). The Odyle Energy boost event ends: with Membership it is spent twice per run and without it once. The guaranteed T1 to T3 equipment vouchers become Substance Change Vouchers and part of the T3 Kina becomes bound."
+    },
+    {
+     "tipo": "nuevo",
+     "area": "sistema",
+     "clase": null,
+     "titulo": "Growth Support e insignia Sprout",
+     "detalle": "Nuevo sistema de apoyo al crecimiento (Ctrl + H) con tres programas hasta el 10 de marzo de 2027 y sets de equipo +10 a +15. La insignia Sprout es para cuentas creadas desde el 25 de noviembre con menos de 220K de CP y menos de 3.500 de item level: quien juega mazmorras con ellos recibe energía Odyle (hasta 14 veces por semana).",
+     "importante": false,
+     "titulo_en": "Growth Support and Sprout Badge",
+     "detalle_en": "New growth support system (Ctrl + H) with three programs until March 10, 2027 and +10 to +15 gear sets. The Sprout Badge is for accounts created since November 25 with under 220K CP and under 3,500 item level: players who run dungeons with them get Odyle Energy (up to 14 times per week)."
+    },
+    {
+     "tipo": "cambio",
+     "area": "contenido",
+     "clase": null,
+     "titulo": "Abismo en Temporada 2",
+     "detalle": "El tiempo base del Abismo inferior y exterior pasa a 1 hora por personaje a la semana, con piedras de recarga en los Wind Breeze Merchants. Rangos en ciclos de 6 semanas (primera mitad hasta el 27 de enero) y menos puntos para subir de rango. Los Corredores del Abismo se abren con llaves según el asedio de artefactos y se entra desde la interfaz en la fortaleza. Nueva tienda con el cinturón Fighting Spirit y piedras de potencial heroicas. Termina el triple de puntos del Abismo exterior.",
+     "importante": true,
+     "titulo_en": "Abyss in Season 2",
+     "detalle_en": "Base time in the Lower and Outer Abyss becomes 1 hour per character per week, with recharge stones at the Wind Breeze Merchants. Ranks run in 6 week cycles (first half until January 27) and fewer points are needed per rank. Abyss Corridors open with keys earned from Artifact Siege and are entered from the UI inside the stronghold. New shop items include the Fighting Spirit Belt and Heroic Potential Stones. The Outer Abyss triple points event ends."
+    },
+    {
+     "tipo": "cambio",
+     "area": "contenido",
+     "clase": null,
+     "titulo": "Pesadilla, Shugo Festival y campo de batalla",
+     "detalle": "Pesadilla añade Layer II y en Layer I se puede jugar cualquier nivel; el 50 % del daño por la espalda se suma al frontal y el Clérigo recibe +15 % de daño PvE ahí. Shugo Festival cambia dos modos, baja a 2 llaves al día con recompensas x1,5. Nuevo campo de batalla de captura de banderas, Stormslumber Snowfield. Los jefes de campo dan más fragmentos y tienen misiones semanales.",
+     "importante": false,
+     "titulo_en": "Nightmare, Shugo Festival and battleground",
+     "detalle_en": "Nightmare adds Layer II and Layer I lets you play any level; 50% of back attack damage is added to front attack and Clerics get +15% PvE damage there. Shugo Festival swaps two modes and drops to 2 keys per day with 1.5x rewards. New capture the flag battleground, Stormslumber Snowfield. Field bosses give more fragments and have weekly missions."
+    },
+    {
+     "tipo": "cambio",
+     "area": "sistema",
+     "clase": null,
+     "titulo": "Santuario, tienda de temporada y mercado",
+     "detalle": "El Santuario unifica los puntos de recompensa garantizada (8 puntos para un vale de Ludra; 3 vales y 5 millones de kina dan el brazalete de Ludra) y Ludra Fácil pierde el Frenzy. Monedas Oath de Temporada 2 y se reinician las misiones y límites de la tienda. El mercado limita los precios según la media y el mínimo de objetos raros baja a 40 Quna. Los objetos temporales de la Temporada 1 se eliminan.",
+     "importante": false,
+     "titulo_en": "Sanctuary, season shop and Exchange",
+     "detalle_en": "The Sanctuary unifies guaranteed reward points (8 points for a Ludra voucher; 3 vouchers and 5 million Kina give Ludra's Bracelet) and Ludra Easy loses its Frenzy. Season 2 Oath Coins arrive and shop missions and limits reset. The Exchange limits prices around the average and the Rare minimum drops to 40 Quna. Season 1 time-limited items are removed."
+    },
+    {
+     "tipo": "cambio",
+     "area": "habilidad",
+     "clase": null,
+     "titulo": "Cambios comunes de clase",
+     "detalle": "Las habilidades Assault de todas las clases dan hasta 80 % de defensa y tolerancia elemental, sin reducción de enfriamiento y un 50 % más rápidas. Bloqueo y evasión reducen su propio enfriamiento 0,1 s al tener éxito. Las habilidades anticuración reducen más la curación recibida y ahora también el robo de vida.",
+     "importante": true,
+     "titulo_en": "Common class changes",
+     "detalle_en": "Assault skills for every class give up to 80% Defense and elemental tolerance, ignore cooldown reduction and are 50% faster. Block and evasion skills cut their own cooldown by 0.1s on success. Anti-heal skills reduce incoming healing more and now also reduce HP absorption."
+    },
+    {
+     "tipo": "buff",
+     "area": "clase",
+     "clase": "Gladiator",
+     "titulo": "Gladiador: Frenzy",
+     "detalle": "Nuevo efecto Frenzy (daño PvE +20 %, PvP +10 %, se acumula 2 veces) que dan Ruinous Blow, Rush Strike, Mocking Blade y otras. Más daño PvE en básicos (+30 %), Rending y Smashing Blow (+20 %), Ruinous Blow (+20 %, dos usos) y Rush Strike (+100 %). Overhead Slam y Upward Strike pierden la mitad del daño base pero se activan con Frenzy. Experienced Counterstrike da mucho menos daño PvE y PvP por nivel.",
+     "importante": true,
+     "titulo_en": "Gladiator: Frenzy",
+     "detalle_en": "New Frenzy effect (+20% PvE, +10% PvP damage, stacks twice) granted by Ruinous Blow, Rush Strike, Mocking Blade and others. More PvE damage on basic attacks (+30%), Rending and Smashing Blow (+20%), Ruinous Blow (+20%, two charges) and Rush Strike (+100%). Overhead Slam and Upward Strike lose half their base damage but trigger with Frenzy. Experienced Counterstrike gives much less PvE and PvP damage per level."
+    },
+    {
+     "tipo": "cambio",
+     "area": "clase",
+     "clase": "Templar",
+     "titulo": "Templario: Judgment en cadena",
+     "detalle": "Judgment hace un 30 % más de daño PvE y 10 % PvP, se usa hasta 3 veces seguidas con daño extra y da Power of Judgment (ataque +20 %). Shield Smite y Doom Shield reinician Judgment. Punishing Strike baja un 10 % en PvE, Punishment pasa a instantánea y Fury da mucho menos daño por nivel.",
+     "importante": true,
+     "titulo_en": "Templar: chained Judgment",
+     "detalle_en": "Judgment deals 30% more PvE and 10% more PvP damage, can be used up to 3 times in a row with bonus damage and grants Power of Judgment (+20% Attack). Shield Smite and Doom Shield reset Judgment. Punishing Strike loses 10% PvE damage, Punishment becomes instant and Fury gives much less damage per level."
+    },
+    {
+     "tipo": "cambio",
+     "area": "clase",
+     "clase": "Assassin",
+     "titulo": "Asesino: insignias propias",
+     "detalle": "Las insignias pasan a ser un buff propio que consume Insignia Explosion (enfriamiento 5 s, hasta 250 % con 5 insignias). Heart Gore pasa a 3 usos seguidos con +80 % de daño con Killing Intent, que da Ambush. Más daño PvE en básicos (+10 %), Savage Fang (+20 %) y Triniel's Dagger (+30 %).",
+     "importante": true,
+     "titulo_en": "Assassin: self Insignias",
+     "detalle_en": "Insignias become a self buff consumed by Insignia Explosion (5s cooldown, up to 250% with 5 Insignias). Heart Gore becomes 3 consecutive casts with +80% damage under Killing Intent, granted by Ambush. More PvE damage on basic attacks (+10%), Savage Fang (+20%) and Triniel's Dagger (+30%)."
+    },
+    {
+     "tipo": "cambio",
+     "area": "clase",
+     "clase": "Ranger",
+     "titulo": "Arquero: Precision y Resonance",
+     "detalle": "Marking Shot da Precision al usarse y activa Burst Arrow, que hace +100 % de daño PvE y +30 % PvP y da Resonance (+20 % de daño elemental). Explosive Arrow +80 %, Drill Dart y Deadshot +30 % en PvE. Tempest Shot baja un 25 % en PvE y Arrow Scattershot un 30 % en PvP.",
+     "importante": true,
+     "titulo_en": "Ranger: Precision and Resonance",
+     "detalle_en": "Marking Shot grants Precision on use and triggers Burst Arrow, which deals +100% PvE and +30% PvP damage and grants Resonance (+20% elemental damage). Explosive Arrow +80%, Drill Dart and Deadshot +30% in PvE. Tempest Shot loses 25% PvE damage and Arrow Scattershot 30% PvP damage."
+    },
+    {
+     "tipo": "buff",
+     "area": "clase",
+     "clase": "Sorcerer",
+     "titulo": "Hechicero: hielo y fuego",
+     "detalle": "Winter's Shackles y Winter's Illusion hacen un 250 % más de daño PvE, Firestorm y Blaze un 20 % más. Hellfire gana Heat (+150 % de daño), Glacial Smite y Winter's Illusion hacen +150 % a objetivos congelados y Fire Wall y Cold Storm se pueden usar en movimiento. Sus ataques pasan a tener daño elemental.",
+     "importante": true,
+     "titulo_en": "Sorcerer: frost and fire",
+     "detalle_en": "Winter's Shackles and Winter's Illusion deal 250% more PvE damage, Firestorm and Blaze 20% more. Hellfire gains Heat (+150% damage), Glacial Smite and Winter's Illusion deal +150% to frozen targets and Fire Wall and Cold Storm can be used while moving. Its attacks now deal elemental damage."
+    },
+    {
+     "tipo": "cambio",
+     "area": "clase",
+     "clase": "Spiritmaster",
+     "titulo": "Spiritmaster: espíritus y Spirit's Descent",
+     "detalle": "Invocar espíritus baja de 15 s a 10 s. Spirit's Descent pasa a dar daño elemental y con él Elemental Fusion hace +100 %, aunque su daño PvE base baja un 35 %. Dimensional Control ya no pide espíritu y acelera al invocado. Sus ataques pasan a tener daño elemental.",
+     "importante": true,
+     "titulo_en": "Spiritmaster: spirits and Spirit's Descent",
+     "detalle_en": "Spirit summons drop from 15s to 10s. Spirit's Descent now gives elemental damage and Elemental Fusion deals +100% under it, although its base PvE damage drops 35%. Dimensional Control no longer needs a spirit and speeds up the summon. Its attacks now deal elemental damage."
+    },
+    {
+     "tipo": "cambio",
+     "area": "clase",
+     "clase": "Chanter",
+     "titulo": "Cantor: más daño y menos apoyo",
+     "detalle": "Más daño PvE en varias habilidades (+10 % a +20 %). Undefeated Mantra y Blessing of Life dan menos por nivel, Power of the Storm da 10 % de velocidad al grupo en vez de 20 % y Sprint Mantra se sustituye por Tempest's Call (ataque +10 % pero sin curación durante el efecto).",
+     "importante": true,
+     "titulo_en": "Chanter: more damage, less support",
+     "detalle_en": "More PvE damage on several skills (+10% to +20%). Undefeated Mantra and Blessing of Life give less per level, Power of the Storm gives the party 10% speed instead of 20% and Sprint Mantra is replaced by Tempest's Call (+10% Attack but no healing during the effect)."
+    },
+    {
+     "tipo": "cambio",
+     "area": "clase",
+     "clase": "Cleric",
+     "titulo": "Clérigo: más daño, menos curación",
+     "detalle": "Mucho más daño PvE: Discharge y similares, Condemnation y Empyrean Lord's Grace +50 %, Divine Aura +60 %, Bolt +30 %. Healing Enhancement da menos curación por ataque, Light of Protection da menos por nivel y Salvation pasa de +100 % a +20 % de curación recibida.",
+     "importante": true,
+     "titulo_en": "Cleric: more damage, less healing",
+     "detalle_en": "Much more PvE damage: Discharge and similar skills, Condemnation and Empyrean Lord's Grace +50%, Divine Aura +60%, Bolt +30%. Healing Enhancement gives less healing from Attack, Light of Protection gives less per level and Salvation goes from +100% to +20% incoming healing."
+    },
+    {
+     "tipo": "cambio",
+     "area": "sistema",
+     "clase": null,
+     "titulo": "Mejoras y arreglos",
+     "detalle": "Presets de equipo y habilidades de 3 a 5, sincronización automática en Soul Binding y opción de mostrar alas en vez de capa. Las Hidden Cubes piden nivel 45. Se retira la receta de energía Odyle a kina y el Santuario de evento Corroded Decontamination Facility. Quien tenga kina negativa queda fuera de los rankings y sin recompensas de Temporada 1.",
+     "importante": false,
+     "titulo_en": "Improvements and fixes",
+     "detalle_en": "Gear and skill presets go from 3 to 5, Soul Binding gets auto sync and you can show wings instead of the cloak. Hidden Cubes require level 45. The Odyle Energy to Kina recipe and the Corroded Decontamination Facility event Sanctuary are removed. Players with negative Kina are excluded from rankings and Season 1 rewards."
+    }
+   ]
+  },
+  {
+   "region": "EU",
+   "fecha": "2026-12-16",
+   "titulo": "Nuevo emparejamiento de servidores del Abismo y las grietas",
+   "url": "https://aion2.plaync.com/en-us/board/notice/view?articleId=6b222fe84e6662e14249ef35",
+   "resumen": "Anuncio de NC. Se publican las nuevas parejas de servidores para el Abismo y las Spacetime Rifts en todas las regiones. En el Abismo ahora pueden emparejarse servidores de la misma facción (por ejemplo Asmodian contra Asmodian) y las parejas se irán cambiando para equilibrar el combate.",
+   "titulo_en": "New Abyss and Rift server matchmaking",
+   "resumen_en": "NC announcement. New server pairings for the Abyss and Spacetime Rifts are published for every region. In the Abyss, servers of the same faction can now be paired (for example Asmodian vs. Asmodian) and pairings will change periodically to keep combat balanced.",
+   "cambios": [
+    {
+     "tipo": "cambio",
+     "area": "contenido",
+     "clase": null,
+     "titulo": "Parejas del Abismo",
+     "detalle": "En Europa hay 25 parejas para el Abismo; varias son de la misma facción, como Siel con Bakarma (Elyos) o Israphel con Marchutan (Asmodian). Las parejas se revisarán de forma periódica.",
+     "importante": true,
+     "titulo_en": "Abyss pairings",
+     "detalle_en": "Europe has 25 Abyss pairings; several are same faction, such as Siel with Bakarma (Elyos) or Israphel with Marchutan (Asmodian). Pairings will be reviewed periodically."
+    },
+    {
+     "tipo": "cambio",
+     "area": "contenido",
+     "clase": null,
+     "titulo": "Parejas de las grietas",
+     "detalle": "Las Spacetime Rifts mantienen un servidor Elyos contra uno Asmodian, por ejemplo Siel contra Zikel o Vaizel contra Lumiel en Europa.",
+     "importante": false,
+     "titulo_en": "Rift pairings",
+     "detalle_en": "Spacetime Rifts keep one Elyos server against one Asmodian server, for example Siel vs. Zikel or Vaizel vs. Lumiel in Europe."
+    }
+   ]
+  },
+  {
    "region": "KR",
    "fecha": "2026-12-16",
    "url": "https://aion2.plaync.com/ko-kr/board/update/view?articleId=6b219538b91033e0fd946860",

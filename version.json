@@ -1,7 +1,7 @@
 {
- "version": "202612160015",
- "fecha": "2026-12-16T00:15:59",
- "notas": "Parche del 2026-12-16: notas KR y protección de grupos EU",
+ "version": "202612161258",
+ "fecha": "2026-12-16T12:58:49",
+ "notas": "Parche del 2026-12-16: Temporada 2, Brawler y emparejamiento de servidores",
  "archivos": [
   "comun.db.gz",
   "parches.json",
